@@ -1,0 +1,16 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: macos-latest   # el agente es solo para Mac
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]   # la mínima que admite setup.py y la de desarrollo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: python -m pytest -q

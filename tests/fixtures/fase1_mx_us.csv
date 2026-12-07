@@ -1,0 +1,2399 @@
+id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type
+in-59e3f835c9ce6488,indeed,https://mx.indeed.com/viewjob?jk=59e3f835c9ce6488,,Full Stack Developer (AI Integration) Mayormente remoto,talent moon,"Cuajimalpa, DIF, Mexico",2026-11-27,fulltime,direct_data,monthly,22000.0,25000.0,MXN,False,,,,,"**Full Stack Developer (AI Integration)**
+
+* **Ubicación:** Cuajimalpa, Ciudad de México
+* **Modalidad:** Mayormente remoto (asistencia presencial de 1 a 2 veces al mes)
+* **Experiencia:** 2 a 3 años
+* **Sueldo:** Hasta $22,000 MXN netos mensuales
+
+**¿Qué buscamos?**
+
+Buscamos un **Full Stack Developer** con 2 a 3 años de experiencia en desarrollo de aplicaciones web, interesado en participar en la construcción de soluciones tecnológicas que integren desarrollo de software, inteligencia artificial y procesamiento de datos.
+
+La persona ideal tendrá conocimientos tanto en frontend como en backend, experiencia trabajando con bases de datos y APIs, y nociones de integración de modelos de inteligencia artificial, herramientas de búsqueda semántica y agentes inteligentes.
+
+Buscamos a alguien con capacidad de aprendizaje, pensamiento analítico y entusiasmo por desarrollar soluciones tecnológicas de principio a fin.
+
+**Responsabilidades**
+
+* Desarrollar y mantener aplicaciones web utilizando React y JavaScript para la construcción de interfaces dinámicas e interactivas.
+* Diseñar, desarrollar e integrar servicios backend utilizando Python, principalmente con FastAPI y/o Django.
+* Crear, consumir y mantener APIs RESTful para la comunicación entre aplicaciones y servicios externos.
+* Diseñar y gestionar bases de datos relacionales y NoSQL, utilizando PostgreSQL, SQL Server y MongoDB.
+* Participar en el desarrollo de procesos ETL y transformación de datos mediante Pandas.
+* Integrar funcionalidades de inteligencia artificial en aplicaciones, incluyendo LLMs, RAG, búsqueda semántica y agentes conversacionales.
+* Colaborar en la implementación de soluciones de procesamiento de lenguaje natural, reconocimiento de voz y modelos de machine learning.
+* Participar en el despliegue, mantenimiento y monitoreo de aplicaciones mediante Docker y pipelines CI/CD.
+* Contribuir a la mejora continua del rendimiento, escalabilidad y estabilidad de las soluciones desarrolladas.
+
+**Requisitos técnicos**
+
+**Frontend**
+
+* Experiencia con React y JavaScript.
+* Desarrollo e integración de interfaces web dinámicas.
+* Consumo e integración de servicios backend.
+
+**Backend**
+
+* Experiencia con Python.
+* Conocimientos de FastAPI y/o Django.
+* Diseño, desarrollo y consumo de APIs RESTful.
+
+**Bases de datos y procesamiento de información**
+
+* Conocimientos de PostgreSQL y/o SQL Server.
+* Experiencia o familiaridad con MongoDB.
+* Conocimientos de bases de datos vectoriales como pgvector o ChromaDB.
+* Manejo de Pandas para procesamiento y transformación de datos.
+
+**Inteligencia Artificial**
+
+* Conocimientos de integración de LLMs.
+* Familiaridad con arquitecturas RAG y búsqueda semántica.
+* Conocimientos de LangChain y/o LangGraph.
+* Deseable experiencia con Whisper ASR, scikit-learn, TensorFlow o PyTorch.
+
+**DevOps e infraestructura**
+
+* Conocimientos de Docker.
+* Familiaridad con procesos CI/CD, GitHub Actions y/o Jenkins.
+* Deseable conocimiento de MLflow.
+* Familiaridad con herramientas de monitoreo y observabilidad como Prometheus y Grafana.
+
+**¿Qué ofrecemos?**
+
+* Sueldo de hasta **$22,000 MXN netos mensuales**.
+* Esquema de trabajo mayormente remoto.
+* Asistencia presencial únicamente de 1 a 2 veces al mes.
+* Zona de trabajo: Cuajimalpa, Ciudad de México.
+* Oportunidad de participar en proyectos que combinan desarrollo de software e inteligencia artificial.
+* Ambiente de aprendizaje y crecimiento profesional.
+
+Sueldo: $22,000.00 - $25,000.00 al mes
+
+Lugar de trabajo: remoto híbrido en Cuajimalpa, CDMX",,https://mx.indeed.com/cmp/Talent-Moon,,,,,,,,,,,,
+in-efe5d4a220655c55,indeed,https://mx.indeed.com/viewjob?jk=efe5d4a220655c55,https://grnh.se/hwe2kp8v6us,Senior Angular Developer,Orion Innovation,"Ciudad de México, DIF, Mexico",2026-11-26,,,,,,,False,,,,,"Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and media, consumer products, automotive, industrial automation, professional sports and entertainment, life sciences, ecommerce, and education.
+
+Buscamos un(a) **Senior Angular Developer** apasionado(a) por el desarrollo Frontend moderno y la creación de experiencias digitales de alto impacto para integrarse a un importante proyecto de transformación tecnológica.
+
+Serás responsable de liderar la modernización de interfaces legacy hacia una nueva plataforma basada en **Angular 21**, colaborando con arquitectos, equipos Backend y áreas de negocio para construir soluciones escalables, performantes y alineadas con los más altos estándares de experiencia de usuario.
+
+**Requisitos**
+--------------
+
+* 5+ años de experiencia en desarrollo Frontend con Angular.
+* Experiencia sólida en Angular, TypeScript, HTML5 y CSS3/SASS.
+* Experiencia desarrollando aplicaciones responsivas y enfocadas en UX/UI.
+* Consumo e integración de APIs REST.
+* Experiencia con arquitecturas basadas en Microfrontends.
+* Conocimientos sólidos en NgRx y RxJS.
+* Experiencia trabajando bajo metodologías ágiles (Scrum/Kanban).
+* Experiencia en pruebas unitarias utilizando Jasmine/Karma o Jest.
+* Experiencia con Docker y procesos de integración continua.
+* Conocimiento de Git y herramientas de desarrollo colaborativo.
+
+**Inglés intermedio**
+
+**Deseable**
+------------
+
+* Experiencia en OpenShift.
+* GitHub Actions y pipelines CI/CD.
+* SonarQube u otras herramientas de calidad de código.
+* AWS.
+* Microsoft Entra ID, OAuth2 o mecanismos modernos de autenticación.
+* Participación en proyectos de migración o modernización de aplicaciones legacy.
+* Experiencia en entornos corporativos de alta demanda transaccional.
+
+**Responsabilidades**
+---------------------
+
+* Liderar técnicamente el desarrollo Frontend utilizando Angular 21.
+* Participar en la migración de aplicaciones legacy hacia una plataforma moderna.
+* Colaborar con equipos Backend y Arquitectura para la integración de servicios REST.
+* Garantizar una experiencia de usuario moderna, accesible y alineada con estándares de diseño corporativo.
+* Implementar componentes reutilizables, mantenibles y escalables.
+* Asegurar el cumplimiento de estándares de calidad mediante pruebas automatizadas y validaciones dentro de los pipelines CI/CD.
+* Participar activamente en procesos ágiles y en la mejora continua del producto.
+
+**Te ofrecemos**
+----------------
+
+* Salario competitivo.
+* Prestaciones de ley.
+* Seguro de vida.
+* Seguro de gastos médicos mayores.
+* Vales de despensa
+* Participación en un proyecto estratégico de modernización tecnológica.
+* Esquema presencial con posibilidad de híbrido conforme a desempeño (3 días oficina / 2 días home office).
+* Desarrollo profesional en tecnologías Frontend de última generación.
+
+Orion is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, color, creed, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, citizenship status, disability status, genetic information, protected veteran status, or any other characteristic protected by law.
+
+Candidate Privacy Policy
+
+Orion Systems Integrators, LLC and its subsidiaries and its affiliates (collectively, ""Orion,"" ""we"" or ""us"") are committed to protecting your privacy. This Candidate Privacy Policy (orioninc.com) (""Notice"") explains:
+
+* What information we collect during our application and recruitment process and why we collect it;
+* How we handle that information; and
+* How to access and update that information.
+
+Your use of Orion services is governed by any applicable terms in this notice and our general Privacy Policy.",,https://mx.indeed.com/cmp/Orion-Innovation,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/4674a3ee9df212bec030abf5a0b91b4e,https://www.orioninc.com/,,,,,,,2.4,16.0,,
+in-ff0babf7230b792c,indeed,https://mx.indeed.com/viewjob?jk=ff0babf7230b792c,https://grupo-nach.ats.pandape.com/Detail/14273750?ov=4&utm_source=indeed&utm_medium=referral&utm_campaign=feed&utm_term=organic&utm_content=ats,Backend Developer,nach,"Coyoacán, DIF, Mexico",2026-11-25,fulltime,direct_data,monthly,30000.0,36000.0,MXN,False,,,,,"En Nach Capital Humano nos encontramos en búsqueda de tu talento como Backend Developer, para unirte a nuestro equipo de trabajo.
+
+**¿Qué buscamos?**
+
+Experiencia en:
+
+* Desarrollo con Java.
+* Uso de Srping (Boot, MVC, Cloud).
+* Solid, patrones de diseño.
+* API´s
+* Bases de datos: Oracle SQL, PL-SQL.
+* Manejo de AWS (ECS, lambdas, SQS, SNS, SES, S3).
+* Docker.
+* Pruebas Unitarias (JUnit, Mockito).
+
+**¿Qué te ofrecemos?**
+
+* Prestaciones de ley (IMSS, vacaciones, aguinaldo, etc ).
+* Seguro de gastos médicos mayores.
+* Seguro de gastos médicos menores.
+* Caja de ahorro.
+
+Modalidad de trabajo **presencial** en: **CDMX SUR**
+
+Horario de L-V de 09:00 a.m. a 07:00 p.m.
+
+Si estás interesado postúlate por este medio.",,https://mx.indeed.com/cmp/Nach,,,,,,,,,3.9,17.0,,
+in-c222120ba1042d81,indeed,https://mx.indeed.com/viewjob?jk=c222120ba1042d81,,Java Fullstack Developer,Consultoria Asteci,"Ciudad de México, DIF, Mexico",2026-11-24,fulltime,direct_data,monthly,40000.0,45000.0,MXN,False,,,,,"¿Eres especialista en desarrollo Java y tienes experiencia construyendo aplicaciones empresariales con tecnologías frontend modernas?
+
+**Posición: Java Fullstack Developer**
+
+**Requisitos técnicos:**
+
+* Experiencia con Java 11 / 17.
+* Desarrollo backend con Spring Boot y Spring Framework.
+* Diseño y desarrollo de arquitecturas de microservicios.
+* Construcción e integración de APIs REST.
+* Conocimientos de Spring Security, JWT y OAuth2.
+* Experiencia frontend con Angular o React.
+* Manejo de JavaScript / TypeScript.
+* Conocimientos de bases de datos SQL.
+* Uso de Git y herramientas de integración continua.
+* Inglés avanzado, capaz de comunicarse en entornos profesionales y técnicos.
+
+**Ofrecemos**
+
+Sueldo competitivo, acorde con tu experiencia y conocimientos.  
+Prestaciones de ley Superiores a la Ley
+
+Transporte gratuito.  
+Esquema de trabajo hibrido 2 HO 3 Oficina, ubicación Estado de México.  
+Oportunidades de crecimiento y desarrollo profesional.
+
+**¿Te interesa la oportunidad?**
+
+Envíame tu CV actualizado para agendar una entrevista laboral
+
+Sueldo: $40,000.00 - $45,000.00 al mes
+
+Beneficios:
+
+* Aumentos salariales
+* Estacionamiento de la empresa
+
+Lugar de trabajo: remoto híbrido en Ciudad de México, CDMX",,https://mx.indeed.com/cmp/Consultoria-Asteci,,,,,,,,,4.0,2.0,,
+in-3cc95f64c4374469,indeed,https://mx.indeed.com/viewjob?jk=3cc95f64c4374469,,Full Stack .Net Developer,Link Bits,"Ciudad de México, DIF, Mexico",2026-11-23,fulltime,direct_data,monthly,25000.0,25000.0,MXN,False,,,,,"**LINK BITS**, compañía líder con más de 15 años de trayectoria en la venta y distribución de productos de audio e iluminación, solicita: **DESARROLLADOR DE SOFTWARE E INTELIGENCIA ARTIFICIAL.**
+
+**Objetivo del puesto:** Diseñar, desarrollar e implementar soluciones tecnológicas que integren Inteligencia Artificial con nuestros sistemas empresariales (ERP, CRM y plataformas web) para automatizar tareas y optimizar los procesos operativos, logísticos y comerciales de la organización.
+
+**Requisitos y Conocimientos Técnicos:**
+
+* **Formación académica:** Licenciatura o Ingeniería en Sistemas Computacionales, Desarrollo de Software, Ciencia de Datos, Inteligencia Artificial o carreras afines.
+* **Experiencia:** 1 a 2 años en desarrollo de software, integración de sistemas e implementación de herramientas de Inteligencia Artificial.
+* **Desarrollo Backend y Bases de Datos:** Dominio de C#, ASP.NET Core, desarrollo e integración de APIs REST y reglas de negocio; manejo de SQL Server y lenguaje SQL (consultas, relaciones entre tablas y transacciones) y nociones básicas de bases de datos NoSQL.
+* **Desarrollo Frontend:** Dominio de React, TypeScript y JavaScript para el desarrollo de interfaces web, formularios, validaciones y consumo de APIs.
+* **Inteligencia Artificial y Automatización:** Experiencia integrando APIs de IA y modelos de lenguaje (LLMs), uso de Python para automatización y procesamiento de datos, así como manejo de asistentes de programación con IA (Claude Code, Codex, Cursor, GitHub Copilot o similares).
+
+**Funciones Principales:**
+
+* **Desarrollo e integración Full-Stack:** Construir y mantener funcionalidades de extremo a extremo (interfaces, lógica de negocio, bases de datos y APIs REST), así como ejecutar migraciones y actualizaciones asegurando la continuidad de las reglas de negocio.
+* **Implementación de IA:** Integrar modelos de lenguaje y flujos de datos en el ERP, CRM y plataformas web para optimizar inventarios, pedidos, logística, atención al cliente y generación de análisis o resúmenes ejecutivos.
+* **Seguridad, calidad y documentación:** Garantizar que las soluciones de IA respeten los permisos y niveles de acceso por usuario; realizar pruebas funcionales junto con QA, monitorear el rendimiento, documentar arquitecturas y manuales, y brindar soporte técnico inicial a los usuarios internos.
+
+**Oferta Laboral:**
+
+* **Salario:** $23,000 a $25,000 netos mensuales (de acuerdo con experiencia y portafolio de proyectos).
+* **Prestaciones:** Conforme a la ley desde el primer día.
+* **Desarrollo:** Oportunidad de participar en la consolidación del área de Inteligencia Artificial en una empresa establecida.
+* **Horario:** Lunes a viernes de 9:30 a.m. a 6:30 p.m. y sábados de 10:00 a.m. a 2:00 p.m. (descanso fijo los domingos).
+
+***En LINK BITS, el futuro lo conectamos nosotros.***
+
+Sueldo: $25,000.00 al mes
+
+Beneficios:
+
+* Opción a contrato indefinido
+
+Lugar de trabajo: Empleo presencial",,https://mx.indeed.com/cmp/Link-Bits-1,,,,,,,,,2.0,5.0,,
+in-a7211e959d7dce48,indeed,https://mx.indeed.com/viewjob?jk=a7211e959d7dce48,https://jobs.gft.com/job/Mexico-City-Java-Backend-Developer-11850/1459463233/,Java Backend Developer,GFT TECHNOLOGIES,"San Miguel Chapultepec I Sección, DIF, Mexico",2026-11-21,,,,,,,False,,,,,"**¿Que buscamos?**
+
+Desarollador Backend
+
+**Tus principales responsabilidades a desarrollar:**
+
+* Definir la arquitectura de referencia de los servicios backend (hexagonal, eventos, CQRS) y mantenerla documentada
+
+• Crear y mantener los arquetipos/templates de proyecto por tipo de servicio: API, consumidor de eventos, proceso batch y hook/webhook
+  
+• Diseñar y supervisar la construcción de microservicios, procesos batch, hooks, APIs y eventos en Java 21 y Spring
+  
+• Establecer prácticas de codificación, nomenclatura, librerías comunes y Definition of Done técnico
+  
+• Aplicar y hacer cumplir desarrollo seguro y los controles de PCI DSS en el código, en conjunto con el responsable de seguridad
+  
+• Definir la estrategia de pruebas: unitarias (JUnit), de integración y funcionales (Cucumber/Gherkin) con umbrales de cobertura
+  
+• Diseñar contratos de API y eventos, y velar por su compatibilidad con los consumidores actuales durante la coexistencia con el monolito
+  
+• Revisar código y arquitectura de las entregas del equipo; mentorizar a los desarrolladores
+  
+• Promover el uso de IA para acelerar el desarrollo, las pruebas y la documentación, con criterios de calidad y seguridad
+  
+• Coordinar con DevOps el despliegue en AWS y con Datos la estrategia de persistencia y migración de datos  
+  
+  
+  
+
+**Requisitos mandatorios:**
+
+Lenguaje y frameworks
+  
+
+* Java 21 (records, virtual threads, pattern matching, APIs modernas) a nivel experto
+* Ecosistema Spring: Spring Boot, Spring Web/WebFlux, Spring Data, Spring Security, Spring Cloud, Spring Batch
+* Construcción de procesos batch robustos e idempotentes
+
+Arquitectura y patrones
+  
+
+* Arquitectura hexagonal (puertos y adaptadores) y arquitecturas distribuidas
+* Arquitectura orientada a eventos y CQRS; consistencia eventual, sagas, idempotencia
+* Patrones de diseño creacionales, estructurales y de comportamiento aplicados con criterio
+* Creación y gobierno de arquetipos de proyecto
+* Diseño de APIs REST y contratos (OpenAPI) y de eventos (esquemas, versionado)
+
+Seguridad y cumplimiento
+  
+
+* Desarrollo seguro (OWASP, manejo de secretos, validación de entradas, cifrado)
+* PCI DSS: conocimiento práctico del impacto en el código y en el manejo de datos de tarjeta
+* OAuth 2.0 / OIDC, mTLS y gestión de API keys
+* 3D Secure: comprensión del flujo de autenticación de transacciones
+
+Nube e infraestructura (AWS)
+  
+
+* AWS: API Gateway, SNS, SQS, EKS, ElastiCache (Redis), RDS/Aurora PostgreSQL
+* Infraestructura como código: Terraform y CloudFormation
+* Contenedores (Docker) y orquestación con Kubernetes (EKS)
+
+Datos
+  
+
+* PostgreSQL (modelado, rendimiento, migraciones versionadas) y Redis (caché y patrones de uso)
+* MongoDB (modelado documental y casos de uso adecuados)
+* Criterio para elegir el almacén de datos según el patrón de acceso
+
+Calidad y pruebas
+  
+
+* Pruebas unitarias y de integración con JUnit (y Mockito/Testcontainers)
+* Pruebas funcionales y de comportamiento con Cucumber y Gherkin (BDD)
+* Integración de pruebas y análisis de calidad en pipelines CI/CD
+
+Productividad con IA
+  
+
+* Uso de asistentes de IA para generar código, pruebas y documentación con revisión crítica
+* Experiencia o disposición para trabajar con flujos de desarrollo guiados por especificaciones (SDD)
+
+Deseables
+  
+
+* Experiencia en migración de monolito a microservicios con el patrón de estrangulamiento
+* Experiencia en pagos, banca o fintech
+* Conocimiento de CDC y de estrategias de coexistencia de datos (dual-write, shadow mode)
+* Observabilidad (trazas distribuidas, métricas, logging estructurado) y Dynatrace
+* Conocimiento de SonarQube, Gitflow y prácticas DevSecOps
+
+7. Experiencia y certificaciones
+  
+
+* 8+ años en desarrollo backend con Java, con al menos 3 años en arquitecturas de microservicios en producción
+* Experiencia liderando técnicamente equipos de desarrollo
+* Haber llevado servicios críticos a producción en un entorno regulado
+* Certificaciones valoradas (no excluyentes): AWS Certified Developer o Solutions Architect, Oracle Certified Professional Java, CKAD, HashiCorp Terraform Associate
+
+Habilidades blandas
+  
+
+* Liderazgo técnico y capacidad de mentoría
+* Comunicación clara con perfiles técnicos y de negocio
+* Criterio para equilibrar velocidad, calidad y seguridad
+* Autonomía y gestión de la incertidumbre en un programa de gran escala
+
+Criterios de evaluación de candidatos
+
+Criterio Peso Qué validar
+  
+Java 21 y Spring 20% Dominio real del lenguaje y del ecosistema, no solo uso básico
+  
+Arquitectura (hexagonal, eventos, CQRS) 20% Diseñó y operó arquitecturas distribuidas en producción
+  
+Seguridad y PCI DSS 15% Aplicó controles en código y trabajó bajo auditoría
+  
+AWS e infraestructura como código 15% Terraform/CloudFormation, EKS, SNS/SQS, bases de datos gestionadas
+  
+Pruebas y calidad 10% JUnit, Cucumber/Gherkin y cobertura en pipelines
+  
+Liderazgo y mentoría 15% Lideró equipos y definió estándares de ingeniería
+  
+Uso de IA en desarrollo 5% Uso crítico y seguro de asistentes de IA
+
+  
+
+**Soft skills:**
+
+* Liderazgo
+* Gestión de Stakeholders
+* Resolución de Problemas
+* Manejo de Conflictos
+* Construcción de Relaciones
+* Toma de Decisiones
+* Comunicación
+* Proactivo
+* Pragmático
+* Trabajo en equipo
+* Estratega
+* Control
+* Adaptabilidad
+* Creativo
+* Negociación
+* Autogestión
+  
+
+*-En cumplimiento con nuestras disposiciones en materia de protección de datos personales, te informamos que la información que nos proporciones, será tratada conforme al Aviso de Privacidad que encontrarás en nuestra página web.En el apartado: Aviso de privacidad para el tratamiento de datos personales- candidato-*
+
+  
+
+Als Partner für IT-Beratung und Software-Entwicklung sind wir auf die digitale Transformation unserer Kunden aus den Bereichen Finanzen, Versicherungen und Industrie spezialisiert. Unsere rund 700 Talente in Deutschland entwickeln mit modernsten Technologien nachhaltige Lösungen.
+
+**Qué ofrecemos**
+-----------------
+
+* Conciliación y Flexibilidad: Posibilidad de trabajar desde casa híbrido/remoto, jornadas flexibles y viernes intensivos.
+* Formación y Desarrollo: Plan personalizado, programas formativos.
+* Beneficios Sociales: Seguro vida, apoyo teletrabajo.
+* Beneficios Flexibles ""a la carta"": Bolsa corporativa para comida, transporte, seguro médico, guardería y formación, ajustada a tus necesidades y combinada con retribución flexible
+* Paquete de Reubicación (si aplica): Apoyo económico, asesoramiento, patrocinio visas.
+* Programa de Recomendaciones.
+* Programa de Bienestar: Nutrición, Física, Mental. Descuentos con Wellhub. Servicio de apoyo psicológico gratuito.
+* Vida en GFT: Oficinas inteligentes, eventos, premios de valores, charlas inspiradoras.
+* Cultura corporativa internacional.",,https://mx.indeed.com/cmp/Gft-Technologies,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/618e9792d623306723381deb3cf2716b,https://www.gft.com/,,"10,000+",Decline to state,"En tant que leader de la transformation numérique, GFT a une présence mondiale sur 15 marchés, plus de 10 000 employés déterminés et plus de 35 ans d'expérience.",,,4.5,118.0,,
+in-601b5a309adb6a66,indeed,https://mx.indeed.com/viewjob?jk=601b5a309adb6a66,https://gsbsolutions1.recruitee.com/l/en/o/full-stack-mern-developer-remote-in-mexico?source=Indeed,Full Stack MERN Developer | Remote in Mexico,GSB,"Ciudad de México, DIF, Mexico",2026-11-21,fulltime,direct_data,yearly,100000.0,100000.0,MXN,True,,,,,"Important IT company At the Latin American level, growth requires:
+
+#### **Full Stack MERN Developer**
+
+***Job Summary***
+
+We are looking for a highly skilled and experienced Full Stack Developer to join our innovative team. The successful candidate will be responsible for designing and implementing user interface components for JavaScript-based web and mobile applications utilizing the React ecosystem, as well as developing server-side logic. This role demands a focus on high performance and responsiveness, working closely with designers and developers to deliver scalable, efficient, and visually appealing applications.
+
+***Key Responsibilities***
+
+* Develop new user-facing features using React.js and related technologies.
+* Create reusable components and front-end libraries for future use.
+* Translate designs and wireframes into high-quality, maintainable code.
+* Optimize components for maximum performance across web-capable devices and browsers.
+* Collaborate with product teams and backend developers.
+* Write clean, scalable, and maintainable code.
+* Conduct code reviews.
+* Stay current with emerging trends and technologies.
+
+* Participate in the full software development lifecycle.
+* Assist in task estimation and planning.
+* Design and implement low-latency, high-availability applications.
+* Ensure security and data protection.
+* Integrate Azure data storage solutions.
+* Build and maintain microservices architectures.
+* Develop and maintain RESTful APIs.
+* Utilize Express framework.
+* Employ Mongoose and Mongo Driver.
+* Write MongoDB aggregation pipelines.
+* Practice TDD (preferred).
+
+***Technical Skills - Must Have***
+
+* JavaScript and TypeScript
+* React.js
+* Flux / Redux
+* ES6+
+* RESTful APIs
+
+* Business requirements translation
+* Performance benchmarking and optimization
+* Git
+* JWT
+* Jest / Mocha
+* Node.js and Express
+* Microservices
+* MongoDB and aggregation pipelines
+* CI/CD
+
+***Technical Skills - Nice to Have***
+
+* Cloud providers
+* Immutable.js
+* Isomorphic React
+* Webpack, Babel, NPM
+
+***Soft Skills***
+
+* Excellent communication skills
+* Teamwork and collaboration
+* Continuous learning mindset
+* Strong problem-solving and analytical abilities
+
+**ADVANCED CONVERSATIONAL ENGLISH AND SPANISH ESSENTIAL** (Will be evaluated).
+
+If you are a foreingner residing in Mexico, you must have a valid INE, CURP, NSS and RFC.
+
+**Job type:** Remote.
+
+**Location**: Mexico -This position is fully remote; however, candidates must be currently residing in Mexico.
+
+**Salary**: $100,000 MXN gross
+
+**Benefits**: Excellent superior benefits.",,https://mx.indeed.com/cmp/Gsb-15061cef,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/7846255db9d1d3cd30ddbaeebfc87738,https://gsb.lat/,,,,,,,2.3,4.0,,
+in-facc285df908a8f3,indeed,https://mx.indeed.com/viewjob?jk=facc285df908a8f3,,Full Stack Developer,Infortia,"Ciudad de México, DIF, Mexico",2026-11-20,fulltime,direct_data,monthly,50000.0,60000.0,MXN,False,,,,,"Estamos buscando **Fullstack / Web Performance**
+
+**OBJETIVO**
+
+Diseñar, programar y optimizar activos web de alta conversión (landing pages, funnels dinámicos y micrositios de campaña) con el fin de maximizar el retorno de inversión publicitaria.
+
+**PRINCIPALES ACTIVIDADES**
+
+Asegurar que las plataformas ofrezcan tiempos de carga ultrarrápidos, cumpliendo con los estándares de **Core Web Vitals** y respondiendo con flexibilidad a pruebas A/B y personalización dinámica del tráfico en tiempo real.
+
+**Desarrollo Frontend y Arquitectura de Landing Pages**
+
+* Maquetar y programar landing pages dinámicas, funnels de ventas multietapa y micrositios de campaña utilizando frameworks modernos (React, Vue) o desarrollo vanilla optimizado (HTML5 semántico, CSS modular/Tailwind, JavaScript ES6+).
+* Asegurar una arquitectura frontend ultraligera, evitando dependencias que degraden el rendimiento en dispositivos móviles.
+* Garantizar diseño *mobile-first* y adaptabilidad *responsive* completa.
+
+**Optimización de Conversión (CRO) y Personalización Dinámica**
+
+* Implementar pruebas A/B y multi variantes a nivel de código o mediante plataformas de testing y minimizando el parpadeo de pantalla (*flickering*).
+* Programar la inyección y personalización de contenido en tiempo real basado en el origen del tráfico, parámetros URL (UTMs), intención de búsqueda o dispositivo.
+
+**Optimización Extrema de Rendimiento Web (Core Web Vitals)**
+
+* Auditar y refactorizar continuamente los recursos web (imágenes, scripts de terceros, CSS bloqueante) para mantener estándares técnicos de velocidad de élite.
+* Gestionar la compresión y entrega de imágenes (WebP, AVIF), renderizado condicional de fuentes y lazy loading nativo.
+* Eliminar CSS bloqueante (*Critical CSS inlining*) y aplicar carga asíncrona/diferida a scripts.
+
+**Integración MarTech y Backend Ligero**
+
+* Desarrollar endpoints o funciones serverless para procesar envíos de formularios y validación de datos.
+* Coordinar con el Tracking Specialist la implementación de eventos, evitando que las etiquetas (GTM / Consent Mode) perjudiquen el rendimiento.
+
+**REQUISITOS**
+
+* **Formación:** Ingeniería en Sistemas, Desarrollo de Software o equivalente.
+* **Experiencia:** 3 a 4 años desarrollando frontend/fullstack **orientado a marketing digital, e-commerce o lead generation. (INDISPENSABLE)**
+* **Hard Skills (Frontend & Performance):** Dominio de HTML5, CSS3/Tailwind, JS (ES6+), React/Vue. Manejo avanzado de herramientas de auditoría (Lighthouse, DevTools Profiler).
+* **Hard Skills (Backend & MarTech):** APIs REST, Webhooks, entornos Serverless (AWS Lambda, Vercel) y manipulación del DOM para CRO.
+* **Soft Skills:** Enfoque analítico orientado a métricas de negocio (ROI, conversión), capacidad para entornos de ritmo acelerado y lanzamientos continuos.
+
+**OFRECEMOS**
+
+* Sueldo: Entre $50,000 a $60,000 Brutos mensuales por honorarios
+* Esquema: Remoto | Radicar en la CDMX indispensable
+
+Sueldo: $50,000.00 - $60,000.00 al mes
+
+Lugar de trabajo: Empleo remoto",,https://mx.indeed.com/cmp/Infortia,,,,,,,,,,,,
+in-bef87200392efa3f,indeed,https://mx.indeed.com/viewjob?jk=bef87200392efa3f,https://talento.novasolutionsystems.com/jobs/741121-java-developer,JAVA DEVELOPER,NOVA SOLUTIONS SYSTEMS,"Ciudad de México, DIF, Mexico",2026-11-19,,,,,,,False,,,,,"Desarrollo Backend
+
+* 5+ años de experiencia en desarrollo de software (preferentemente APIs RESTful)
+* Dominio Avanzado de programación en JAVA 11 o superior
+* Dominio Avanzado en Diseño y Desarrollo de Servicios:
+
+o RestFul,  
+o SOAP,  
+
+* Dominio Avanzado en Desarrollo con:
+
+o Spring Boot,  
+o Spring Security  
+o Spring Data  
+o Spring MVC  
+o Hibernate/JPA  
+
+* Dominio Avanzado de Implementación de Desarrollo de Colas de mensajería
+
+o IBM MQ  
+
+* Conocimientos de patrones de Diseño y principios de SOLID
+* Conocimiento de patrones de arquitectura de software:
+
+o Microservicios  
+o Capas  
+
+* Conocimiento en la identificación de riesgos y requerimientos no funcionales en el desarrollo de
+
+software  
+
+* Experiencia con herramientas de aplicación:
+
+o Atlassian Suite  
+o GIT  
+o CI/CD  
+o Jenkins  
+o Sonarqube  
+o Pipelines  
+
+* Conocimiento de arquitecturas de contenedores como Kubernates y Open Shift
+* Conocimiento de metodologías SCRUM y KANBAN para trabajo en equipo
+* Dominio avanzado en temas relacionados con la alta disponibilidad, resiliencia, seguridad y calidad en el desarrollo de API’s
+
+* Liderazgo y gestión de talento técnico
+* Comunicación efectiva y enfoque a resultados
+* Pensamiento estratégico y capacidad de resolución de conflictos
+* Organización, planificación y priorización efectiva bajo presión
+* Se requiere que la persona sea a fin con las competencias INVEX enfocadas en el proyecto:
+
+Deseable:
+
+* Experiencia en instituciones financieras
+* Experiencia con sistemas bancarios
+* Conocimientos de WSO2
+* Experiencia con Open shift
+* Dominio Avanzado de Framework Quarkus",,https://mx.indeed.com/cmp/Nova-Solutions-Systems,,https://www.novasolutionsystems.com,,,,,,,3.8,8.0,,
+in-9ab9157257c364c6,indeed,https://mx.indeed.com/viewjob?jk=9ab9157257c364c6,,Cloud Golang Developer,NET2SOURCE INC GLOBAL,"Benito Juárez, DIF, Mexico",2026-11-19,fulltime,direct_data,monthly,60000.0,85000.0,MXN,False,,,,,"**Cloud Golang Developer**
+
+The Software Developer – Golang at builds high-performance, cloud-native backend services that power large-scale distributed systems. You'll write clean, scalable Go code, design service-to-service communication with gRPC and Protocol Buffers, and deploy on modern cloud infrastructure. This is a hands-on engineering role for a builder who thrives on solving complex problems in a collaborative, Agile environment — and wants their code running in production at global scale.  
+Responsibilities(include but are not limited to)  
+Design, develop, test, and maintain scalable backend services and microservices using Golang.  
+Build and integrate service communication layers using gRPC, RPCs, and Protocol Buffers (Protos).  
+Develop and deploy cloud-native applications on Google Cloud Platform (GCP), ensuring high availability, performance, and reliability.  
+Contribute to the design of distributed systems, including service discovery, concurrency patterns, and fault tolerance.  
+Set up and maintain monitoring, health checks, and prober configurations to ensure operational excellence.  
+Collaborate with cross-functional teams (developers, SREs, QA) through the full software development lifecycle in an Agile/Scrum environment.  
+Participate in code reviews, write unit tests, and uphold engineering best practices for maintainable, secure code.  
+Required Qualifications  
+4–8 years of professional software development experience (L4 / Tier II equivalent).  
+Strong hands-on development experience in Golang (Go).  
+Solid working knowledge of RPCs, gRPC, and Protocol Buffers (Protos).  
+Proven experience building cloud-native software and distributed systems.  
+Familiarity with microservices architecture, concurrency, version control (Git), and CI/CD practices.  
+Strong problem-solving skills and the ability to work effectively in a collaborative, fast-paced team.  
+Preferred Qualifications  
+Hands-on experience with Google Cloud technologies, including:  
+CCFE (Cloud Config Front End)  
+CLH (Cloud Logging/Health)  
+Probers setup and configuration  
+Spanner queues / Cloud Spanner  
+CAIS  
+Background in large-scale, cloud-native software engineering and highly available distributed systems.  
+Exposure to containerization (Docker/Kubernetes), observability tooling, and DevOps practices.
+
+Sueldo: $60,000.00 - $85,000.00 al mes
+
+Idioma:
+
+* Inglés (Obligatorio)
+
+Lugar de trabajo: remoto híbrido en Benito Juárez, CDMX",,https://mx.indeed.com/cmp/Net2source-Inc-Global,,,,,,,,,,,,
+in-98d82543cbe9c72b,indeed,https://mx.indeed.com/viewjob?jk=98d82543cbe9c72b,https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/155842BR?Codes=Indeed,Performance Test Lead,Infosys,"Ciudad de México, DIF, Mexico",2026-11-14,,,,,,,False,,,,,"**Job Description – Performance Tester**  
+**Job Title:** Quality Engineering Lead  
+**Location:** Mexico  
+**Experience:** 6-7 Years  
+**Role Summary**  
+We are seeking a Performance Tester with strong experience in performance, load, stress, scalability, and endurance testing of web applications, APIs, and backend services. The candidate will be responsible for designing performance test strategies, developing workload models and scripts, executing tests, analyzing system behavior, identifying performance bottlenecks, and ensuring applications meet defined response time, throughput, scalability, and reliability requirements.  
+**Key Responsibilities**
+
+* Analyze Business Requirements, Non-Functional Requirements (NFRs), application architecture, and performance SLAs.
+* Develop detailed Performance Test Strategy, Test Plan, workload models, scenarios, and test scripts.
+* Perform load, stress, spike, endurance/soak, scalability, and volume testing.
+* Develop and maintain performance test scripts using tools such as Apache JMeter, Micro Focus LoadRunner, or Gatling.
+* Perform performance testing of web applications, APIs, microservices, and backend systems.
+* Define realistic workload models based on concurrent users, transactions per second (TPS), throughput, and production usage patterns.
+* Configure and execute performance tests across multiple environments.
+* Monitor and analyze key performance metrics such as response time, throughput, error rate, CPU utilization, memory utilization, database performance, and network latency.
+* Identify application, API, database, infrastructure, and network-related performance bottlenecks.
+* Correlate test results with server-side monitoring and application performance data.
+* Collaborate with Developers, Architects, DevOps, Database, Infrastructure, and Business teams to troubleshoot performance issues.
+* Perform performance validation after application fixes, infrastructure changes, and releases.
+* Integrate performance tests with CI/CD pipelines where applicable.
+* Prepare detailed performance test reports, bottleneck analysis, SLA comparison, and recommendations for stakeholders.
+* Participate in requirement reviews, sprint planning, defect triage, and release-readiness discussions.
+
+**Required Skills**
+
+* Strong hands-on experience in Performance Testing and Engineering.
+* Experience with performance testing tools such as Apache JMeter, LoadRunner, or Gatling.
+* Strong understanding of load, stress, spike, endurance, scalability, and volume testing.
+* Experience in performance test scripting, parameterization, correlation, assertions, and test data management.
+* Experience testing REST APIs, web applications, and backend services.
+* Strong knowledge of performance metrics including response time, percentile response times, TPS, throughput, concurrency, and error rates.
+* Experience analyzing CPU, memory, disk, network, application, and database performance metrics.
+* Experience identifying and troubleshooting application and infrastructure performance bottlenecks.
+* Good knowledge of HTTP/HTTPS, REST APIs, JSON, web services, and client-server architecture.
+* Working knowledge of SQL for backend validation and database performance analysis.
+* Experience with monitoring/APM tools such as Dynatrace, AppDynamics, Grafana, Splunk, or Azure Monitor.
+* Experience with defect management tools such as Jira or Azure DevOps.
+* Strong understanding of SDLC, STLC, Agile/Scrum, and performance testing lifecycle.
+* Strong analytical, troubleshooting, communication, and problem-solving skills.
+
+**Preferred Skills**
+
+* Experience with cloud environments such as Microsoft Azure, AWS, or Google Cloud.
+* Experience in API and microservices performance testing.
+* Knowledge of Docker and Kubernetes environments.
+* Experience integrating performance testing into Jenkins, Azure DevOps, or GitHub Actions CI/CD pipelines.
+* Exposure to performance testing of database-intensive and high-volume applications.
+* Knowledge of Java, JavaScript, Groovy, Python, or similar scripting/programming languages.
+* Experience with log analysis and observability platforms.
+* Understanding of capacity planning and performance engineering concepts.
+* Experience supporting production performance analysis and troubleshooting.
+* Ability to communicate in Spanish is preferred for Mexico client engagements.
+
+**Key Deliverables**
+
+* Performance Test Strategy and Test Plan
+* Non-Functional Requirements / SLA Validation
+* Performance Test Scripts
+* Workload Model and Test Scenarios
+* Load, Stress, Spike, and Endurance Test Results
+* Performance Test Execution Reports
+* Bottleneck and Root Cause Analysis
+* Performance Metrics and SLA Reports
+* Performance Improvement Recommendations
+* Test Closure Report",,https://mx.indeed.com/cmp/Infosys,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3da3b97b6f16b9eaf7b736ff548625f2,https://www.infosys.com,Bengaluru,"10,000+",more than $10B (USD),,,,3.8,16853.0,,
+in-25b07ee0ac64138d,indeed,https://mx.indeed.com/viewjob?jk=25b07ee0ac64138d,https://ids-comercial.ats.pandape.com/Detail/14128473?ov=4&utm_source=indeed&utm_medium=referral&utm_campaign=feed&utm_term=organic&utm_content=ats,Desarrollador Java Backend – Spring Framework,IDS COMERCIAL,"Benito Juárez, DIF, Mexico",2026-11-10,fulltime,direct_data,monthly,30000.0,33000.0,MXN,False,,,,,"**Desarrollador Java Backend – Spring Framework**
+
+**Modalidad:** Híbrida 2 a 3 días a la semana en sitio
+
+**Skill técnico fundamental, centrado en desarrollo back end:**
+
+* JAVA 8
+* Spring Core (principalmente)
+* Deseable: Security, Cloud, Boot
+* Maven y/o Gradle
+* Git y GitFlow
+* Pruebas unitarias Junit
+* Deseable: Mockito
+* Patrones de diseño
+* SCRUM Fundamentals y/o Developer
+* Conocimientos en uso de comandos en consola/terminal
+* Conocimientos en SonarQube
+* Conocimientos en Jenkins",,https://mx.indeed.com/cmp/Ids-Comercial,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/1c51ef995f03d8408af3df61cf568fbb,http://www.ids.com.mx,M?xico,"501 to 1,000",$100M to $500M (USD),,,,3.4,102.0,,
+in-a327242ef4370c8e,indeed,https://mx.indeed.com/viewjob?jk=a327242ef4370c8e,https://jobs.ashbyhq.com/anyone-ai/94c9c3cd-2043-4089-971f-1b7aea928287?utm_source=r7nd13bqoN,Backend Developer (Mexico),Anyone AI,"Ciudad de México, DIF, Mexico",2026-11-09,,direct_data,hourly,45.0,80.0,MXN,True,,,,,"Anyone AI is recruiting skilled Backend Developers (Python and JavaScript/TypeScript; working knowledge of Java, C#, or Go) to work on a project with a leading AI Lab.
+
+**Qualifications:**
+
+* Advanced professional written proficiency in English
+* 3–7 years of professional software engineering experience
+* Strong proficiency in Python and JavaScript/TypeScript; working knowledge of Java, C#, or Go
+* Backend or full‑stack development experience in production systems
+* Experience with testing frameworks (e.g., pytest, Jest, JUnit, xUnit, Go testing)
+* Proven ability to debug and navigate large, multi‑file codebases
+* Experience with code reviews, refactoring, and production migrations
+
+**Engagement:** Part-time, project-based expert evaluation work
+
+**Work Type:** Remote
+
+Contributors will design and evaluate realistic software engineering tasks, including bug resolution, feature implementation, refactoring/migration, and test generation. Work includes both creating complex coding scenarios and reviewing peer submissions for quality and accuracy.
+
+This is a project-based consultant role. Consultants will be paid on a per-project basis; hourly rates are estimates based on anticipated completion time. Consultants control their own schedule, provide their own tools, and may simultaneously provide services to other vendors/employers (subject to those vendors’ allowances).
+
+**Responsibilities:**
+
+Contributors will:
+
+* Design and implement multi-file coding tasks across bug fixing, feature development, refactoring, and testing
+* Write clear natural-language specifications and reference implementations
+* Develop and extend unit and integration test suites
+* Review peer-generated tasks for correctness, clarity, and realism
+* Identify edge cases, ambiguities, and potential failure modes
+* Ensure alignment between specifications, code, and expected outputs
+
+**Expected Outcomes:**
+
+* High-quality, production-realistic coding tasks
+* Complete and correct reference implementations
+* Robust test coverage and validation artifacts
+* Structured, actionable peer review feedback",,https://mx.indeed.com/cmp/Anyone-Ai,,,,,,,,,,,,
+in-8c7d6562f445cc3e,indeed,https://mx.indeed.com/viewjob?jk=8c7d6562f445cc3e,,Jr Java Developer,Operadora RP,"Anzures, DIF, Mexico",2026-11-06,fulltime,direct_data,monthly,20000.0,28000.0,MXN,False,,,,,"En **Concepto Móvil** buscamos un **Jr Java Developer** para integrarse al equipo de desarrollo de Concepto Pagos. Buscamos talento para participar en el desarrollo de aplicaciones y servicios Backend, así como en el mantenimiento y mejora de sistemas utilizando Java, contribuyendo a la calidad, funcionalidad y evolución de nuestras soluciones tecnológicas.
+
+**Responsabilidades**
+
+* Desarrollar aplicaciones y servicios Backend utilizando Java.
+* Analizar requerimientos funcionales y técnicos para proponer soluciones de software.
+* Diseñar funciones y componentes de acuerdo con los estándares de desarrollo establecidos.
+* Diseñar y modelar bases de datos para los proyectos asignados.
+* Desarrollar servicios web RESTful de mediana complejidad.
+* Resolver incidencias relacionadas con desarrollos nuevos y sistemas existentes.
+* Participar en la integración de servicios Backend con componentes Frontend.
+* Apoyar en actividades de despliegue, generación de reportes y mantenimiento de aplicaciones.
+* Gestionar dependencias y librerías, así como colaborar en la actualización de herramientas de terceros.
+
+**Requisitos**
+
+* Licenciatura o Ingeniería concluida en Sistemas Computacionales o carrera afín.
+* Experiencia de 2 a 3 años en desarrollo de software.
+* Inglés técnico.
+
+**Conocimientos técnicos indispensables:**
+
+* Java SE 8 o superior.
+* Java Enterprise Edition (Java EE 7 o superior).
+* Spring Boot para desarrollo de aplicaciones web y standalone.
+* SQL avanzado.
+* Maven para gestión de dependencias y construcción de proyectos.
+* Git para control de versiones.
+* Manejo de consola Linux.
+* JAX-RS para desarrollo de servicios RESTful.
+* Patrones de diseño de software.
+* Pruebas de APIs con Postman o SoapUI.
+
+**Conocimientos deseables:**
+
+* Experiencia en proyectos de medios de pago.
+* ActiveMQ u otras herramientas de mensajería.
+* UML.
+* Apache Camel.
+* Manejo de servidores de aplicaciones como Payara Micro o Tomcat.
+* PostgreSQL.
+* Conocimientos de Keycloak, JMS, Angular, SonarQube y Redis.
+
+**Competencias:**
+
+* Pensamiento analítico y resolución de problemas.
+* Orientación a resultados.
+* Calidad y atención al detalle.
+* Trabajo en equipo.
+* Comunicación efectiva.
+* Adaptabilidad al cambio.
+* Compromiso y responsabilidad.
+* Iniciativa y mejora continua.
+
+**Ofrecemos:**
+
+* Contrato por tiempo indeterminado.
+* Sueldo competitivo
+* Prestaciones de ley y superiores.
+* Jornada laboral de lunes a viernes.
+* Horario de 9:00 a 18:00 horas.
+* Ubicación: Anzures, Miguel Hidalgo, C.P. 11590, CDMX.
+
+Si cuentas con experiencia en desarrollo Backend con Java y buscas participar en proyectos tecnológicos, te invitamos a postularte.
+
+Sueldo: $20,000.00 - $28,000.00 al mes
+
+Beneficios:
+
+* Caja de ahorro
+* Vales de despensa
+
+Pregunta(s) de postulación:
+
+* ¿Actualmente estás laborando?
+* Años de experiencia en desarrollo de software
+
+Lugar de trabajo: remoto híbrido en 11590, Anzures, CDMX",,https://mx.indeed.com/cmp/Operadora-Rp,,,,,,,,,,,,
+in-892d999c69a2a2fc,indeed,https://mx.indeed.com/viewjob?jk=892d999c69a2a2fc,,Java Backend Developer (Microservicios),NFQ ADVISORY SERVICES & SOLUTIONS MEXICO,"Ciudad de México, DIF, Mexico",2026-11-03,,direct_data,monthly,20000.0,40000.0,MXN,False,,,,,"Java Backend Developer (Microservicios) - Querétaro o CDMX
+
+En **NFQ Advisory** buscamos un **Java Backend Developer** con experiencia en desarrollo de aplicaciones y microservicios, integración de servicios y soluciones cloud, que contribuya al desarrollo, mantenimiento y optimización de plataformas tecnológicas.
+
+Si tienes experiencia trabajando con Java, Spring Boot, arquitecturas de microservicios y servicios en AWS, y te interesa participar en soluciones de alta disponibilidad y entornos tecnológicos dinámicos, ¡esta oportunidad es para ti!
+
+¿Cuál será tu principal reto?
+
+* Diseñar, desarrollar y mantener aplicaciones backend y microservicios utilizando Java y Spring Boot.
+* Desarrollar y ejecutar Shell Scripts y procesos batch para la automatización de tareas.
+* Implementar integraciones entre servicios mediante RabbitMQ y/o Kafka.
+* Desarrollar e integrar APIs y servicios utilizando herramientas como GraphQL y Swagger.
+* Trabajar con soluciones desplegadas en AWS y colaborar en el mantenimiento de sus componentes.
+* Desarrollar y ejecutar pruebas unitarias, así como realizar análisis de calidad de código mediante SonarQube.
+* Diagnosticar y resolver incidencias técnicas, brindando soporte a aplicaciones en ambientes productivos.
+* Participar en la gestión e implementación de cambios, análisis de causa raíz y definición de acciones correctivas y preventivas.
+* Colaborar con equipos multidisciplinarios para garantizar la estabilidad, escalabilidad y continuidad de los servicios.
+
+¿Qué buscamos?
+
+* Experiencia en desarrollo con **Java 17 o versiones posteriores**.
+* Dominio de **Spring Boot y arquitectura de microservicios**.
+* Experiencia en integración de servicios mediante **RabbitMQ y/o Kafka**.
+* Conocimientos y experiencia trabajando con **AWS**.
+* Desarrollo y ejecución de pruebas unitarias.
+* Manejo de herramientas de análisis y calidad de código como **SonarQube**.
+* Experiencia en Shell Scripting y ejecución de procesos batch.
+* Conocimiento de Jira y metodologías ágiles.
+* Experiencia en soporte de aplicaciones, gestión de cambios y resolución de incidencias.
+
+¿Qué conocimientos adicionales valoramos?
+
+* Experiencia con bases de datos NoSQL, particularmente **MongoDB**.
+* Desarrollo e integración de APIs con **GraphQL y Swagger**.
+* Experiencia o conocimientos en el sector bancario o financiero.
+
+¿Qué encontrarás con nosotros?
+
+* Participación en proyectos estratégicos para instituciones financieras.
+* Retos técnicos que fortalecerán tu experiencia en desarrollo sobre Oracle.
+* Aprendizaje continuo y colaboración con equipos especializados.
+* Un entorno dinámico, innovador y orientado a la excelencia tecnológica.
+* Oportunidades de crecimiento y desarrollo profesional.
+* Sueldo mensual bruto con base a experiencia más prestaciones de ley y beneficios.
+
+**Modalidad de trabajo híbrida, en Querétaro o Ciudad de México.**
+
+Si te encuentras interesado(a), favor de postularte por este medio y registrarte en la siguiente liga, que nos permitirá contar con más detalles de tu información:
+
+https://docs.google.com/forms/d/e/1FAIpQLSfab1AdpYF63rNyIcH9oKkjAMCnA785JSojmji53UyYU-ONAQ/viewform
+
+Sueldo: $20,000.00 - $40,000.00 al mes
+
+Pregunta(s) de postulación:
+
+* ¿Cuál es tu pretensión económica en sueldo mensual bruto?
+* ¿Cuentas con disponibilidad para laboral híbridamente en Querétaro o en CDMX?
+* ¿Cuáles versiones de Java son las que has utilizado'
+
+Lugar de trabajo: Empleo presencial",,https://mx.indeed.com/cmp/Nfq-Advisory-Services-&-Solutions-Mexico,,,,,,,,,,,,
+in-2b7b119aefe1bff3,indeed,https://mx.indeed.com/viewjob?jk=2b7b119aefe1bff3,https://jobs.smartrecruiters.com/NielsenIQ/744000164071988-data-scientist,Data Scientist,NielsenIQ,"Ciudad de México, DIF, Mexico",2026-11-27,fulltime,,,,,,False,,,,,"**Company Description**
+
+Please apply with you CV in English
+
+ **Job Description**
+
+Data Scientist – LATAM
+
+Role Overview
+
+We are looking for a **Data Scientist** to join our LATAM Data Science team. The role combines strong analytical and technical capabilities with the ability to work independently with internal stakeholders, translating business needs into effective data-driven solutions.
+
+The ideal candidate will have hands-on experience in data analysis, automation and statistical methodologies, along with strong Python skills and the ability to communicate analytical concepts clearly to both technical and non-technical stakeholders.
+
+Key Responsibilities
+
+* Own Data Science solutions and provide recommendations for complex analytical and methodological issues.
+* Partner with internal stakeholders to understand business needs and provide guidance on Data Science design and methodology.
+* Independently lead discussions and presentations with stakeholders, clarify questions, and drive topics to resolution.
+* Analyze, manipulate and interpret large and complex datasets.
+* Develop and automate solutions for existing processes, primarily using **Python**.
+* Apply data aggregation, generalization and model validation techniques.
+* Collaborate with local, regional and global Data Science teams to deliver solutions and achieve common objectives.
+* Create clear presentations and analytical summaries that effectively communicate key findings and recommendations.
+* Work independently in a virtual and multicultural environment.
+
+Technical Skills
+
+* Strong experience with **Python** for data analysis and automation.
+* Experience working with large datasets and analytical processes.
+* Knowledge of statistical and model validation techniques.
+* Experience with data visualization tools, particularly **Power BI**.
+* Strong proficiency in **Excel and PowerPoint**.
+* Expertise or strong knowledge in at least one of the following areas:
+  + Sampling
+  + Statistical Modeling
+  + Demography
+  + Research Practices
+  + Data Integration
+
+ **Qualifications**
+
+Qualifications
+
+* Degree in **Data Science, Statistics, Mathematics**, or another quantitative field involving statistical analysis of large datasets.
+* Approximately **2–3+ years of relevant professional experience**, ideally in Market Research, Data Science, Analytics, or a related field.
+* **Advanced English**, with the ability to communicate effectively with regional and global stakeholders.
+* Strong analytical thinking and problem-solving skills.
+* Ability to operate independently and manage priorities with limited supervision.
+
+  
+**Additional Information**
+
+#LI Hybrid
+
+R26\_0028117|MX
+
+**Our Benefits**
+
+* Flexible working environment
+* Volunteer time off
+* LinkedIn Learning
+* Employee-Assistance-Program (EAP)
+
+NIQ may utilize artificial intelligence (AI) tools at various stages of the recruitment process, including résumé screening, candidate assessments, interview scheduling, job matching, communication support, and certain administrative tasks that help streamline workflows. These tools are intended to improve efficiency and support fair and consistent evaluation based on job-related criteria. All use of AI is governed by NIQ’s principles of fairness, transparency, human oversight, and inclusion. Final hiring decisions are made exclusively by humans. NIQ regularly reviews its AI tools to help mitigate bias and ensure compliance with applicable laws and regulations. If you have questions, require accommodations, or wish to request human review were permitted by law, please contact your local HR representative. For more information, please visit NIQ’s AI Safety Policies and Guiding Principles: https://nielseniq.com/global/en/info/niqs-ai-safety-policies/
+
+**About NIQ**
+
+NIQ is the world’s leading consumer intelligence company, delivering the most complete understanding of consumer buying behavior and revealing new pathways to growth. In 2023, NIQ combined with GfK, bringing together the two industry leaders with unparalleled global reach. With a holistic retail read and the most comprehensive consumer insights—delivered with advanced analytics through state-of-the-art platforms—NIQ delivers the Full View™. NIQ is an Advent International portfolio company with operations in 100+ markets, covering more than 90% of the world’s population.
+
+For more information, visit NIQ.com
+
+Want to keep up with our latest updates?
+
+Follow us on: LinkedIn | Instagram | Twitter | Facebook
+
+**Our commitment to Diversity, Equity, and Inclusion**
+
+At NIQ, we are steadfast in our commitment to fostering an inclusive workplace that mirrors the rich diversity of the communities and markets we serve. We believe that embracing a wide range of perspectives drives innovation and excellence. All employment decisions at NIQ are made without regard to race, color, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, disability, genetic information, marital status, veteran status, or any other characteristic protected by applicable laws. We invite individuals who share our dedication to inclusivity and equity to join us in making a meaningful impact. To learn more about our ongoing efforts in diversity and inclusion, please visit the https://nielseniq.com/global/en/news-center/diversity-inclusion",,https://mx.indeed.com/cmp/Nielseniq-6,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/b36ad0277649777a7e45862e1349e96b,https://nielseniq.com/global/en/,,"10,000+",,"NielsenIQ is the industry leader in global measurement and data analytics, and the most trusted source for retail and consumer intelligence.",,,3.6,204.0,,
+in-2024a6fcd3f81d1f,indeed,https://mx.indeed.com/viewjob?jk=2024a6fcd3f81d1f,https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-OPERATIONS-AI-DATA-SCIENTIST-NLE-66215/1461961533/,(CEN) OPERATIONS AI DATA SCIENTIST,CEMEX,"San Pedro Garza García, NLE, Mexico",2026-12-01,,,,,,,False,,,,,"**Job Description**
+-------------------
+
+Help CEMEX create value through AI and Machine Learning by improving, optimizing, and automating operational processes. The Data Scientist will develop and deploy AI-based soft sensors and optimization models to improve process performance, as well as predictive maintenance solutions to increase equipment reliability and reduce unplanned downtime. The role will also apply AI to improve product and process quality, including initiatives such as ROCS quality models and AI-based clinker microscopy. In addition, the Data Scientist will develop AI Agents that leverage operational data and knowledge to support faster, more effective decision-making across Operations.
+
+**Main Responsibilities**
+-------------------------
+
+* **Develop and deploy AI/ML solutions for Operations**, including soft sensors, process optimization models, predictive maintenance models, and AI Agents.
+* **Develop AI-driven Quality solutions**, including applications such as ROCS and clinker microscopy, to improve quality prediction, consistency, process control, and early identification of quality deviations.
+* **Partner with Operations, Quality, Process, and Maintenance experts** to identify high-value opportunities and translate operational challenges into scalable AI/ML solutions.
+* **Prepare, analyze, and validate industrial data** from operational, laboratory, maintenance, and other relevant systems to develop robust, production-ready models.
+* **Validate model performance and business value**, ensuring solutions deliver measurable improvements.
+* **Implement MLOps practices** covering model versioning, testing, deployment, monitoring, retraining, documentation, and lifecycle management using CEMEX-approved platforms and standards
+* **Maintain and operate models** in production, monitoring performance and data/model drift, troubleshooting issues, retraining or recalibrating models, and ensuring sustained performance over time
+
+**Position Challenges**
+-----------------------
+
+* **Driving adoption and value realization:** Moving AI solutions from technical development into tools that Operations teams trust, adopt, and use consistently in daily decision-making.
+* **Operating within real-world infrastructure constraints:** Developing robust solutions despite limitations such as raw-material silos with poor homogenization, inconsistent laboratory testing, equipment malfunctions, unreliable sensors, missing data, connectivity issues, and other process constraints.
+* **Supporting 24/7 operations:** Maintaining and supporting production AI models in continuously operating plants, where process conditions, equipment, raw materials, and operating practices can change over time.
+* **Ensuring data and model reliability:** Identifying when poor model performance is caused by the model itself versus sensor problems, data-quality issues, equipment conditions, process instability, or changes in operating behavior.
+* **Working across multiple disciplines:** Collaborating with Process, Quality, Maintenance, Operations, Automation, IT/OT, and other subject-matter experts to combine AI expertise with deep industrial knowledge.
+* **Connecting Data Science with field reality:** Working periodically on-site to understand processes, equipment, instrumentation, workflows, and operator needs that cannot always be fully understood from data alone.
+* **Keeping pace with AI and technology evolution:** Continuously staying current with advances in AI, Machine Learning, Generative AI, AI Agents, Computer Vision, MLOps, and emerging industrial technologies. Assessing new models, tools, and architectures to determine which can realistically improve SmartOps solutions, while balancing innovation with reliability, cybersecurity, maintainability, cost, and compatibility with CEMEX’s operational environment.
+
+**Qualifications**
+------------------
+
+Any requirement for this role, you may divide these into:
+
+Languages & Location
+
+* Professional proficiency in English and Spanish, with strong written and verbal communication skills.
+* Based in Monterrey.
+* Valid U.S. visa and ability to travel periodically.
+
+Academic Background
+
+* Bachelor’s degree in Engineering, Computer Science, Data Science, Mathematics, Physics, or another discipline with strong quantitative and analytical content.
+* Master’s degree in a relevant technical field is preferred but not required.
+
+  
+
+Experience & Areas of Expertise
+
+* At least 1 year of experience in Data Science, Artificial Intelligence, Machine Learning, software development, or a related technical field.
+* Manufacturing or industrial experience is highly desirable. Experience in cement is not required.
+* Ability to work with Operations and engineering teams to translate real-world operational problems into data- and AI-driven solutions.
+
+Technical Skills
+
+* Strong Python programming and data-analysis skills.
+* Knowledge of Machine Learning and AI model development, validation, deployment, and maintenance.
+* Familiarity with software development practices, version control, testing, and production deployment.
+* Working knowledge of cloud environments, Docker, containers, APIs, and MLOps.
+* Knowledge of Generative AI, AI Agents, Computer Vision, optimization, or predictive modeling is desirable.
+
+Soft Skills
+
+* High learning agility and curiosity, particularly important given the rapid evolution of AI and technology.
+* Strong teamwork, collaboration, and sense of community.
+* Resilience and adaptability when working with complex industrial problems, imperfect data, and changing operational conditions.
+* Empathy and service-oriented mindset, with a strong commitment to supporting Operations.
+* Strong communication skills and ability to collaborate effectively with plant personnel, operators, engineers, and subject-matter experts from different disciplines.
+* Comfortable working both remotely with Operations teams and periodically in the field at plant locations
+
+**Internal/External Relations**
+-------------------------------
+
+INTERNAL
+
+* Cement Operations: Production ; Maintenance , Automation Engineers , Health and Safety , IT Operations , Cybersecurity , Business Evolution Services, Change Management , Central Technology.
+
+EXTERNAL
+
+Vendors of Industrial Optimization solutions (Optimitive) , Predictive Maintenance (Uptime AI , C3AI) and Digital Backbone (Industrial Service Bus.: EPAM - PWC)
+
+**CEMEX Diversity and Inclusion Statement**
+-------------------------------------------
+
+At CEMEX, we recognize the diversity of the world in which we live and in which we do business. We respect diversity, we address the inclusion and non-discrimination of any talented person, regardless of gender, physical ability, age, sexual orientation, culture, ethnicity, religion, political affiliation, marital status, pregnancy / maternity / paternity, and nationality. We promote a culture of equity for the construction of a sustainable business and the well-being and development of CEMEX employees.",Construction,https://mx.indeed.com/cmp/Cemex,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/2d67292ac93f69178b87051044d2d3cc,http://www.cemexmexico.com/index.aspx,"Houston, TX","5,001 to 10,000",$1B to $5B (USD),"CEMEX is a global building materials company that provides high quality products and reliable service to customers and communities throughout the Americas, Europe, Africa, the Middle East, and Asia.",,,3.9,2747.0,,
+in-7dc5e60f8b9b25f6,indeed,https://mx.indeed.com/viewjob?jk=7dc5e60f8b9b25f6,,Machine Learning Engineer,"Tecnologías BG, S de RL de CV","Monterrey, NLE, Mexico",2026-11-30,,direct_data,monthly,73000.0,73000.0,MXN,False,,,,,"**Título del Puesto:** Machine Learning Engineer  
+**Empresa:** Tecnologías BG S. de R.L. de C.V.  
+**Ubicación:** Av. Fundidora 200, 64010 Monterrey, Nuevo León.  
+**Modalidad:** Híbrida (3 días en oficina / 2 días home office)  
+**Salario:** MXN $73,000 mensuales brutos
+
+**Acerca de nosotros:**  
+En **Tecnologías BG S. de R.L. de C.V.** impulsamos la innovación a través de la inteligencia artificial y el análisis avanzado de datos. Estamos buscando un **Machine Learning Engineer**talentoso y orientado a resultados para unirse a nuestro equipo en Monterrey. Si te apasiona llevar modelos del entorno de experimentation a producción y construir soluciones de IA escalables, ¡este es tu lugar!
+
+**¿Qué harás en este rol?**
+
+* Diseñar, desarrollar y desplegar modelos de Machine Learning y Deep Learning en entornos de producción.
+* Colaborar con Data Scientists e Ingenieros de Software para transformar prototipos en soluciones robustas y escalables.
+* Construir y mantener pipelines de MLOps para el entrenamiento, monitoreo y reentrenamiento automatizado de modelos.
+* Optimizar el rendimiento de los modelos (latencia, throughput) y garantizar la calidad de los datos a través de pipelines ETL/ELT eficientes.
+* Implementar mejores prácticas de CI/CD aplicadas a flujos de trabajo de Machine Learning.
+* Investigar y proponer nuevas arquitecturas, herramientas y técnicas de IA para resolver desafíos complejos del negocio.
+
+**¿Qué buscamos? (Requisitos)**
+
+* Experiencia comprobable de 4 a 6 años como Machine Learning Engineer, MLOps Engineer o roles similares.
+* Dominio avanzado de **Python** y sus librerías de ciencia de datos (Pandas, NumPy, Scikit-learn).
+* Experiencia sólida con frameworks de Deep Learning como **PyTorch** o **TensorFlow**.
+* Conocimiento práctico en **MLOps**: MLflow, Kubeflow, o herramientas similares para el ciclo de vida de los modelos.
+* Experiencia con contenedores (**Docker**) y orquestación (**Kubernetes**).
+* Conocimiento en servicios de nube (**AWS, GCP o Azure**), especialmente en sus servicios de IA/ML y computación.
+* Manejo de bases de datos SQL/NoSQL y control de versiones (**Git**).
+* Inglés nivel intermedio-avanzado (B2 o superior) para documentación técnica y colaboración global.
+
+**¿Qué ofrecemos? (Beneficios)**
+
+* **Sueldo competitivo:** MXN $73,000 mensuales brutos, con bonos anuales basados en desempeño y objetivos del proyecto.
+* **Prestaciones superiores a la ley:** 15 días de vacaciones desde el primer año, aguinaldo de 30 días y Seguro de Gastos Médicos Mayores (SGMM) con cobertura familiar.
+* **Fondo de ahorro:** 13% anual con tope máximo, pagadero semestralmente.
+* **Vales de despensa:** $3,500 mensuales libres de impuestos.
+* **Modelo híbrido:** Flexibilidad real para trabajar desde casa 2 días a la semana.
+* **Entorno de primer nivel:** Oficinas modernas y equipadas en la zona de Parque Fundidora, con estacionamiento, áreas de descanso, gimnasio y excelentes opciones de alimentación alrededor.
+
+**¿Cómo aplicar?**  
+Si estás listo para llevar tu carrera al siguiente nivel y construir el futuro de la inteligencia artificial con nosotros, **postúlate directamente a esta vacante**. Nuestro equipo de Talento Humano revisará tu perfil y se pondrá en contacto contigo a la brevedad para iniciar el proceso de selección.
+
+Sueldo: $73,000.00 al mes
+
+Beneficios:
+
+* Días por enfermedad
+* Horarios flexibles
+* Teléfono de la empresa
+* Vacaciones adicionales o permisos con goce de sueldo
+
+Lugar de trabajo: Empleo presencial",,,,,,,,,,,,,,
+in-295ffbd683f24117,indeed,https://mx.indeed.com/viewjob?jk=295ffbd683f24117,https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156190BR?Codes=Indeed,Java Developer,Infosys,"Monterrey, NLE, Mexico",2026-12-01,,,,,,,False,,,,,"In the role of developer, will interface with key stakeholders and apply technical proficiency across different stages of the Software Development Life Cycle including Requirements Elicitation, Application Architecture definition and Design.
+
+Also deliver high-quality code deliverables for a module, lead validation for all types of testing and support activities related to implementation, transition, and warranty. Responsible for demoing the deliverables to client and represent in daily scrum calls. will be part of a learning culture, where teamwork and collaboration are encouraged, excellence is rewarded, and diversity is respected and valued.  
+  
+Responsibilities:
+
+* Work on application enhancement and support - Java based application deployed on AWS cloud
+* work on Full Stack development exposure to DevOps is preferred
+* Write clean, maintainable, and well-documented code.
+* Proficiency in PostgreSQL and other relational databases.
+* Ensure high availability, fault tolerance, and scalability of services.
+* Conduct unit testing and integration testing.
+* Identify and address performance bottlenecks.
+* Ensure data security and compliance.
+
+  
+**Qualifications**  
+Bachelor’s degree in computer science or similar.  
+5-6 years of solid experience as Java Developer  
+  
+**Must have**
+
+* Strong proficiency in: Spring Batch, Springboot and Java for backend development PostgreSQL and relational databases, GHCP, Angular, Autosys, Confluent Kafka, AWS Cloud services, PowerBI Reports, JIRA, GIT
+* Strong English communication skills and collaboration abilities.
+* Excellent problem-solving skills and attention to detail.
+* Experience Working with Agile Methodologies such as Scrum, Kanban or Xtreme Programming
+* Open to work 5 days at Monterrey Office
+
+**Nice to have**
+
+* DevOps practices - Pipeline, EKS, S3",,https://mx.indeed.com/cmp/Infosys,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3da3b97b6f16b9eaf7b736ff548625f2,https://www.infosys.com,Bengaluru,"10,000+",more than $10B (USD),,,,3.8,16853.0,,
+in-c1f38319bc875e9b,indeed,https://mx.indeed.com/viewjob?jk=c1f38319bc875e9b,,Odyssey Intership Program,Carrier,"Santa María, NLE, Mexico",2026-11-30,fulltime,direct_data,monthly,10000.0,10000.0,MXN,False,,,,,"**¡Ya está abierta la convocatoria: Odyssey – Programa de Talento Temprano Digital Hub México (2026)!**
+
+¿Eres estudiante universitario y te interesa impulsar tu carrera en transformación digital y experiencia del cliente interno?
+
+Digital Hub México lidera Odyssey, un programa estructurado de desarrollo de talento que combina capacitación, mentoría y proyectos reales de negocio para fortalecer habilidades digitales de alta demanda y acelerar tu crecimiento profesional.
+
+¿Quiénes pueden postularse?
+
+✅ Estudiantes de **7.º a 9.º semestre en Sistemas, Ingeniería Industrial, TI, Administración, Finanzas, Supply Chain.**  
+✅ Nivel de inglés conversacional  
+✅ Mentalidad de aprendizaje continuo y trabajo en equipo
+
+Vacantes de Prácticas Profesionales (Internships)
+
+MES Developer Odyssey Intern  
+- OutSystems Developer Odyssey Intern  
+- SAP COE Odyssey Intern  
+- Business Operations Analytics Intern  
+- Strategic Programs & Global Communications Intern  
+- Adobe Backend Developer Intern
+
+¿Cómo aplicar?
+
+Envía tu CV a: [email]
+
+¡No pierdas la oportunidad de formar parte de un programa que te permitirá desarrollar habilidades digitales, aprender de expertos y participar en proyectos con impacto real!
+
+Sueldo: $10,000.00 al mes
+
+Lugar de trabajo: remoto híbrido en 64650, Santa María, N. L.",,https://mx.indeed.com/cmp/Carrier,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0c11e24be2a4f0ffb591a56f931970ad,https://corporate.carrier.com,"Palm Beach Gardens, FL","10,000+",more than $10B (USD),"Carrier is the world’s leader in high-technology heating, air-conditioning and refrigeration solutions",,,3.8,1582.0,,
+in-a5ee6f2c6f8e7ad0,indeed,https://mx.indeed.com/viewjob?jk=a5ee6f2c6f8e7ad0,,Practicante de Ingenieria,CAMARA NACIONAL DE COMERCIO SERVICIOS Y TURISMO,"Monterrey, NLE, Mexico",2026-11-30,parttime,direct_data,monthly,9000.0,11300.0,MXN,False,,,,,"PRACTICANTE DE INGENIERÍA (CONSERVACIÓN)
+
+Empresa: OXXO
+
+Dirección: Monterrey N.L
+
+Beca mensual: $9,000 a $11,300.
+
+Actividades de la posición:
+
+\* Dar seguimiento a reportes de mantenimiento de tiendas.
+
+\* Apoyar en la coordinación y seguimiento con proveedores.
+
+\* Actualizar bases de datos y reportes del área.
+
+\* Dar seguimiento a órdenes de trabajo y servicios de mantenimiento.
+
+\* Apoyar en el control de materiales y solicitudes de mantenimiento.
+
+\* Revisar y organizar documentación, facturas y garantías.
+
+\* Elaborar reportes e indicadores de seguimiento.
+
+\* Apoyar en proyectos de mejora y conservación de infraestructura.
+
+\* Dar seguimiento a trabajos de mantenimiento y adecuaciones en tiendas.
+
+\* Apoyar en actividades administrativas propias del área.
+
+¿Qué buscamos?
+
+Estudiantes activos a partir de 4° semestre/tetramestre.
+
+Carreras: Ing. Civil, Arquitectos, Ing. Mecánico Eléctrico, Ing. Electricista, Ing. Industrial.
+
+Disponibilidad en horario matutino (L-V de 8:00 a.m. a 2:00 p.m.).
+
+Habilidades clave
+
+Comunicación
+
+Organización
+
+Trabajo en equipo
+
+Facilidad de palabra
+
+Sueldo: $9,000.00 - $11,300.00 al mes
+
+Lugar de trabajo: Empleo presencial",,https://mx.indeed.com/cmp/Camara-Nacional-De-Comercio-Servicios-Y-Turismo,,,,,,,,,4.8,4.0,,
+in-de446339778aa7ab,indeed,https://mx.indeed.com/viewjob?jk=de446339778aa7ab,,practicante it,CAMARA NACIONAL DE COMERCIO SERVICIOS Y TURISMO,"Monterrey, NLE, Mexico",2026-11-30,parttime,direct_data,monthly,6000.0,6000.0,MXN,False,,,,,"VACANTE: PRACTICANTE DE DESARROLLO DE SOFTWARE
+
+¿QUÉ TE OFRECEMOS?
+
+Beca mensual de $6,000 MXN.
+
+Horario de lunes a viernes, de 9:00 a.m. a 4:00 p.m.
+
+Oportunidad de adquirir experiencia en proyectos tecnológicos reales.
+
+Aprendizaje y desarrollo profesional.
+
+¿QUÉ ACTIVIDADES REALIZARÁS?
+
+Desarrollar e implementar aplicaciones web, móviles o de escritorio.
+
+Participar en decisiones técnicas sobre tecnologías y herramientas de desarrollo.
+
+Integrar soluciones con APIs, bases de datos y plataformas cloud.
+
+Realizar pruebas para validar la calidad del software.
+
+Elaborar documentación técnica y manuales de usuario.
+
+Brindar soporte técnico y mantenimiento a las soluciones desarrolladas.
+
+Desarrollar dashboards y proyectos de analítica de datos.
+
+¿QUÉ CONOCIMIENTOS BUSCAMOS?
+
+Manejo de APIs y protocolos SNMP.
+
+JavaScript.
+
+Python.
+
+Linux Shell Scripting.
+
+Transact-SQL.
+
+Microsoft Office.
+
+SERÁ DESEABLE QUE CONOZCAS:
+
+Zabbix, Grafana y/o Zoho Creator.
+
+¿QUÉ PERFIL BUSCAMOS?
+
+Estudiante de Licenciatura a partir de 7.º semestr
+
+Persona proactiva y enfocada a resultados.
+
+Organización y capacidad para entender procesos y convertirlos en soluciones digitales.
+
+Pensamiento analítico y resolución de problemas.
+
+Comunicación clara y efectiva.
+
+Conocimientos de inglés (nivel básico o intermedio).
+
+¡NO NECESITAS EXPERIENCIA LABORAL
+
+¡Comienza a construir tu experiencia profesional con nosotros!
+
+Sueldo: $6,000.00 al mes
+
+Lugar de trabajo: Empleo presencial",,https://mx.indeed.com/cmp/Camara-Nacional-De-Comercio-Servicios-Y-Turismo,,,,,,,,,4.8,4.0,,
+in-28395b62ec07fdd0,indeed,https://mx.indeed.com/viewjob?jk=28395b62ec07fdd0,https://jobs.gnp.com.mx/job/Analista-Soporte-Comercial-Canal-Agentes-Jr_/1454437300/,Analista Soporte Comercial Canal Agentes Jr.,GNP Seguros,"Nuevo León, NLE, Mexico",2026-11-30,,direct_data,monthly,16307.0,16307.0,MXN,False,,,,,"**Misión u objetivo:**
+----------------------
+
+Contribuir con la promoción de los diferentes ramos de la fuerza productora para el desarrollo y uso de herramientas automáticas que permitan el fortalecimiento y alcance de las metas establecidas del canal
+
+**Función - Responsabilidad:**
+------------------------------
+
+1.- Promover herramientas automáticas de cotización de los diferentes ramos mediante la red de ventas (figuras comerciales y agentes) para transmitir la necesidad comercial (50%)
+
+2.- Dar seguimiento al plan anual de incentivos para incrementar agentes ganadores de campañas (15%)
+
+3.- Dar seguimiento a la comunicación de las circulares emitidas por área central para garantizar la recepción e interpretación correcta de los agentes (15%)
+
+**Escolaridad:**
+----------------
+
+Licenciatura en proceso o trunca en Económico - Administrativa.
+
+**Manejo de Herramientas:**
+---------------------------
+
+Google Suite y/o Microsoft Excel (Básico-Intermedio)
+
+**Conocimientos académicos - certificaciones:**
+-----------------------------------------------
+
+* Análisis de información
+* Gestión administrativa (planeación y control)
+
+**Experiencia y en qué responsabilidades se aplica:**
+-----------------------------------------------------
+
+* Sector asegurador (Vida, Daños, Autos y GMM) (Deseable)
+* Productos de los ramos del sector asegurador
+* Promoción (campañas
+
+**Áreas o Experiencia en:**
+---------------------------
+
+Analista en:
+
+  
+
+* Atención a clientes
+* Promoción
+* Áreas comerciales
+
+**Descripción breve**
+---------------------
+
+* Sueldo bruto mensual de $16,307
+* Prestaciones Superiores
+* Crecimiento
+
+**Sin validez oficial**
+-----------------------
+
+""Nuestra organización garantiza un trato de igualdad de oportunidades y no discriminación en el proceso de reclutamiento entre hombres, mujeres y personas con discapacidad""",Insurance,https://mx.indeed.com/cmp/Gnp-Seguros,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/c7d48ddf4c46f5f4eec2101471b08a8e,https://www.gnp.com.mx/,Guadalajara,"501 to 1,000",,,,,4.1,1088.0,,
+in-ec7e4c507fd5f2c9,indeed,https://mx.indeed.com/viewjob?jk=ec7e4c507fd5f2c9,,Ingeniero de Manufactura,Novelty Manufacturing S.A. de C.V.,"Monterrey, NLE, Mexico",2026-11-30,fulltime,direct_data,monthly,40000.0,40000.0,MXN,False,,,,,"**Ingeniero de Manufactura**
+
+**Novelty Manufacturing S.A. de C.V.**
+
+**Ubicación:** Av. Fundidora 501, Obrera, 64010, Monterrey, Nuevo León, México (Modalidad Presencial) | **Jornada:** Tiempo Completo
+
+**Objetivo del Puesto**
+
+Diseñar, optimizar y estandarizar los procesos productivos en planta, reduciendo desperdicios, tiempos ciclo y costos operativos mientras se aseguran los estándares de calidad, seguridad industrial y cumplimiento de los programas de producción.
+
+**Responsabilidades Principales**
+
+* Analizar, balancear y optimizar líneas de producción mediante estudios de tiempos y movimientos, distribución de planta (*layout*) y capacidad instalada.
+* Implementar herramientas de manufactura esbelta (*Lean Manufacturing*) y mejora continua (5S, Kaizen, SMED, Kanban, Poka-Yoke y VSM) para eliminar cuellos de botella y mermas.
+* Elaborar y mantener actualizada la documentación técnica de manufactura: hojas de proceso, instrucciones de trabajo estándar, rutas de fabricación, *BOM* y análisis de modos y efectos de falla del proceso (*PFMEA*).
+* Liderar el análisis de causa raíz (8D, 5 Porqués, Ishikawa) ante desviaciones de proceso, paros de línea o problemas de calidad, implementando acciones correctivas y preventivas sostenibles.
+* Coordinar la transferencia e introducción de nuevos productos (*NPI*), validando herramentales, fijaciones (*fixtures*), parámetros de maquinaria y corridas piloto junto con Ingeniería de Producto, Calidad y Mantenimiento.
+* Monitorear indicadores clave de manufactura (OEE, productividad, *scrap*, tiempo muerto y cumplimiento de plan) y asegurar el cumplimiento de normas de seguridad e higiene industrial (STPS / ISO 9001).
+
+**Requisitos del Perfil**
+
+* **Formación:** Ingeniería Industrial, Ingeniería Mecánica, Ingeniería Mecatrónica, Ingeniería en Manufactura o carreras afines (concluida o titulado).
+* **Experiencia:** Mínimo 3 años como Ingeniero de Manufactura, Ingeniero de Procesos o Ingeniero Industrial en plantas manufactureras (metalmecánica, automotriz, electrónica, plásticos o ensamblaje).
+* **Conocimientos:** Metodologías *Lean Manufacturing* y Six Sigma (Green Belt deseable), estudio de tiempos y balanceo de líneas, Core Tools (*PFMEA*, Plan de Control, PPAP), AutoCAD / SolidWorks básico-intermedio, Microsoft Excel avanzado, sistemas ERP e inglés técnico intermedio-avanzado.
+* **Competencias:** Pensamiento analítico y orientado a datos, resolución práctica de problemas en piso de producción, liderazgo transversal con operadores y técnicos, y atención minuciosa al detalle.
+
+**Ofrecemos**
+
+* **Compensación:** Sueldo base competitivo acorde a experiencia con revisiones salariales periódicas y bono por cumplimiento de indicadores de productividad y eficiencia operativa.
+* **Prestaciones:** Prestaciones superiores a las de ley (SGMM, seguro de vida, vales de despensa y fondo de ahorro).
+* **Esquema y desarrollo:** Trabajo presencial con base en Av. Fundidora en Monterrey, Nuevo León, comedor subsidiado y desarrollo profesional en entorno industrial.
+
+Sueldo: $40,000.00 al mes
+
+Beneficios:
+
+* Aumentos salariales
+* Estacionamiento gratuito
+* Horarios flexibles
+* Seguro de gastos médicos
+* Seguro de gastos médicos mayores
+
+Lugar de trabajo: Empleo presencial",,,,,,,,,,,,,,
+in-5ed34c4f6205d906,indeed,https://www.indeed.com/viewjob?jk=5ed34c4f6205d906,https://wellsfargo.talentnet.community/jobs/0739bdb7-c48c-4a5a-a10c-5164f77ee840,Fullstack Java Developer (contract),Wells Fargo,"Woodbridge, NJ, USA",2026-12-01,contract,,,,,,False,,,,,"**Description**
+
+**Title****:** Full-Stack Software Engineer
+
+**Location****:: Iselin, NJ**
+
+**Duration****:** 12 months
+
+**Work Engagement****:** W2
+
+**Work Schedule**: Hybrid 3 days in office/2 days remote
+
+**Benefits on offer for this contract position**: Health Insurance, Life insurance, 401K and Voluntary Benefits
+
+**Summary:**
+
+In this contingent resource assignment, you may: Consult on or participate in moderately complex initiatives and deliverables within Software Engineering and contribute to large-scale planning related to Software Engineering deliverables. Review and analyze moderately complex Software Engineering challenges that require an in-depth evaluation of variable factors. Contribute to the resolution of moderately complex issues and consult with others to meet Software Engineering deliverables while leveraging solid understanding of the function, policies, procedures, and compliance requirements. Collaborate with client personnel in Software Engineering. Required Qualifications: Software Engineering experience, or equivalent demonstrated through one or a combination of the following: work or consulting experience, training, military experience, education.
+
+**Key Responsibilities:**
+
+*End‑to‑End Full‑Stack Development*  
+Design, build, test, and deploy full-stack applications across UI, backend, and data layers.  
+Own features from technical design through production release, ensuring performance, security, and operational readiness.  
+Deliver complex, enterprise-grade builds independently while meeting engineering and security standards.  
+  
+*Frontend / UI Engineering*  
+Build modern, responsive, accessible UI experiences using React, JavaScript/TypeScript, HTML5, and CSS3.  
+Develop reusable components, shared libraries, and scalable UI architecture patterns.  
+Optimize for performance, usability, and cross‑browser reliability.  
+  
+*Backend Engineering*  
+Develop scalable backend services using Java, Spring Boot, Spring MVC, Spring Security, Hibernate/JPA.  
+Build and maintain high‑quality RESTful APIs integrating UI, data, and downstream systems.  
+Implement secure coding practices, authentication/authorization, and enterprise API governance.  
+  
+*Graph Databases & Data Integration*  
+Design and implement graph data models (Neo4j or equivalent) for complex, relationship‑heavy domains.  
+Develop and optimize graph queries and integrate graph data within backend services.  
+Work across SQL (MSSQL) and NoSQL (MongoDB) ecosystems within hybrid architectures.  
+  
+*DevOps, Cloud & Platform Engineering*  
+Contribute to and enhance CI/CD pipelines using Git, Maven, Jenkins, Docker, and OpenShift (OCP).  
+Deploy and operate applications in AWS and enterprise container platforms.  
+Improve system reliability, scalability, monitoring, and overall developer productivity.  
+  
+*Technical Leadership & Collaboration*  
+Lead technical design sessions, architecture reviews, and proof‑of‑concept (POC) initiatives.  
+Partner closely with product, platform, data, and AI teams across Consumer Technologies – UCDP.  
+Mentor engineers through code reviews, design guidance, and best‑practice evangelism while staying hands‑on.
+
+**Key Requirements:**
+
+* Applicants must be authorized to work for ANY employer in the U.S. This position is not eligible for visa sponsorship.
+
+* Bachelor’s or Master’s in Computer Science, Computer Engineering, Computer Applications, or related technical field.
+* Professional software engineering experience.
+* Strong frontend experience: React, JavaScript/TypeScript, HTML5, CSS3.
+* Strong backend experience: Java, Spring Boot, Spring MVC, Spring Security, Hibernate/JPA.
+* Proven experience designing and building RESTful APIs.
+* Database expertise with SQL Server and MongoDB.
+* Proficiency with Git, Maven, Jenkins, Docker.
+* Demonstrated ability to independently deliver large, complex solutions in an enterprise environment.
+
+**Preferred / Nice‑to‑Have**  
+Hands‑on experience with graph databases (Neo4j, Aura).  
+Experience designing knowledge graphs or relationship‑driven models.  
+Exposure to AI or GenAI-enabled applications and data platforms.  
+Experience with Kubernetes, OpenShift, and enterprise observability tools.  
+Background supporting large-scale consumer or data platform environments.",,https://www.indeed.com/cmp/Wells-Fargo,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0eeb19f54dae27ec1c6fcf27c9e62781,https://www.wellsfargojobs.com/en/well-life/,"San Francisco, CA","10,000+",more than $10B (USD),"At Wells Fargo, we provide opportunities that go beyond just your career. Whatever living a Well Life looks like to you, you'll find it here. Learn more at wellsfargojobs.com/well-life. ",,,3.6,47823.0,,
+in-e6a94484ee4143f7,indeed,https://www.indeed.com/viewjob?jk=e6a94484ee4143f7,https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Staff-Software-Engineer--Backend_JR369137-2,"Staff Software Engineer, Backend",Salesforce,"New York, NY, USA",2026-12-01,fulltime,direct_data,yearly,197300.0,344700.0,USD,False,,,,,"*To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.*
+
+Job Category
+
+Software Engineering
+
+Job Details
+
+**About Salesforce**
+
+Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.
+
+Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.
+
+**What You'll Actually Be Doing:**
+
+* **Innovate & Build:** Brainstorm with Product Managers, Designers, and fellow Engineers to conceptualize and build new enterprise security and compliance features for our massive, growing user base.
+* **Deliver Impact:** Produce high-quality code and contribute heavily to projects that secure the Slack platform and drive significant business value by unblocking enterprise adoption.
+* **System Ownership:** Actively own core security features or systems (like our SSO, SCIM, or EKM architecture), define their long-term health, and improve surrounding infrastructure.
+* **Operational Excellence:** Assist our skilled support and operations teams in triaging and resolving production issues to maintain high availability.
+* **Level Up the Team:** Mentor other engineers, provide deep code reviews, and elevate our engineering standards, tooling, and processes.
+  
+
+  
+
+**You're our Person If:**
+
+* **Experience:** 7+ years of professional experience building web applications.
+* **Technical Chops:** Proficiency in functional or imperative programming languages (e.g., PHP, Java, Python, Ruby, Go, or C).
+* **CS Fundamentals:** Solid grasp of data structures, algorithms, distributed systems, and information retrieval.
+* **Architecture & Design:** Ability to drive technical decisions, contribute to architecture discussions, and write understandable, testable, and maintainable code.
+* **Communication:** Strong ability to explain complex technical concepts to designers, support staff, and other engineers.
+  
+
+**About Slack**  
+Slack is your Digital HQ – a place where work flows between your people, systems, partners, and customers. From Fortune 100 companies to corner markets, millions of people around the world use Slack to connect their teams, unify their systems, and drive their business forward.
+  
+Slack breaks down communication silos by bringing teams and tools together in channels and Slack Connect. It empowers everyone to automate common tasks and gives people the flexibility to do their best work where, when, and how they prefer. In this digital-first era, Slack’s mission is to make people’s work lives simpler, more pleasant, and more productive.
+  
+**A taste of our scale and reach:**
+
+* **300k+** messages delivered per second
+* **1.79 trillion** messages sent on Slack to date
+* **2.65 billion** actions taken in Slack each day
+* **243 million** minutes spent per week in Huddles
+
+**200k+** paid customers (including 77% of the Fortune 100)
+
+* Daily active users spanning **150+ countries**
+
+Unleash Your Potential
+
+When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and *be your best* , and our AI agents accelerate your impact so you can *do your best* . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.
+
+Accommodations
+
+If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this Accommodations Request Form .
+
+Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our Candidate Privacy Statement for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.
+
+Posting Statement
+
+Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. Know your rights: workplace discrimination is illegal. Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.
+
+In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&#xa;&#xa;The typical base salary range for this position is $197,300 - $313,700 annually. In select cities within the San Francisco and New York City metropolitan area, the base salary range for this role is $237,700 - $344,700 annually.&#xa;&#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",,https://www.indeed.com/cmp/Salesforce,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/e5c3a47b9a23d709978e9623dccbedea,,,Decline to state,Decline to state,,,,4.2,1558.0,,
+in-085033771fdc6d03,indeed,https://www.indeed.com/viewjob?jk=085033771fdc6d03,https://grnh.se/zestnw7n2us,"Senior Software Engineer, Lending",Chime,"New York, NY, USA",2026-11-30,fulltime,direct_data,yearly,164000.0,259000.0,USD,False,,,,,"**About the role**
+------------------
+
+Chime's Lending org builds the products and platforms that give members access to fair, transparent credit and liquidity when they need it most, from Earned Wage Access through MyPay, to flexible overdraft with SpotMe, to longer-term Instant Loans, and the platforms that power credit decisions, funding, repayments, and servicing behind the scenes.
+
+We operate some of Chime's most consequential systems. Our teams build real-time money movement and decisioning infrastructure at scale, including underwriting and eligibility, ledgering and reconciliation, capital markets workflows, repayment systems, and financial transactions that must be correct, resilient, and auditable.
+
+As a Senior Software Engineer in Lending, you'll work at the seam between member-facing products and the platforms that make them possible. This is a role for engineers who want to own more than a single service or feature area. You'll lead technical initiatives that cut across products, platforms, and partner teams, helping shape how Lending evolves as a system, not just how one team ships.
+
+You'll design and build backend systems where correctness, reliability, speed, and operational rigor matter deeply. You'll partner closely with Product, Design, Risk, Data Science, Analytics, Finance, and Operations to turn ambiguous opportunities into durable solutions, influence technical direction across team boundaries, and help raise the bar for how Lending engineers build together.
+
+**Why join Lending?**
+---------------------
+
+**Work on systems that matter**
+
+The products and platforms we build directly impact millions of members and sit at the center of Chime's mission to help everyday people unlock financial progress. The problems are complex, the stakes are real, and the work matters.
+
+**Own a bigger surface area**
+
+This role is designed for engineers who want broader scope. You won't be limited to a narrow feature lane. You'll work across product experiences and shared infrastructure, helping connect strategy, systems, and execution across Lending.
+
+**Build where product and platform meet**
+
+Some of the most interesting engineering work happens in the seams: where member experience depends on credit strategy, where product velocity depends on platform leverage, and where financial correctness meets business speed. This role sits in the middle of those seams and gives you meaningful influence over how they scale.
+
+**Operate in a fast-moving, high-accountability environment**
+
+Lending is a fast-paced fintech environment where we care about moving quickly and building well. We value thoughtful design, strong engineering judgment, high-quality code, and operational excellence. We also actively use AI where it can improve quality, speed, and leverage.
+
+**Grow your technical leadership**
+
+At L5, you'll be expected to do more than deliver strong execution. You'll lead through ambiguity, drive alignment across teams, shape architecture and engineering patterns, and improve how the org operates over time. This is a strong role for engineers who want to expand their influence and prepare for even larger technical scope.
+
+**In this role, you can expect to**
+-----------------------------------
+
+* Lead end-to-end architecture and delivery of backend systems that connect member-facing lending products with shared platforms such as Credit Risk, Capital Markets, Repayments, servicing, and core financial systems
+* Drive complex, cross-team initiatives from problem definition through architecture, implementation, rollout, and iteration, especially where multiple teams or domains need to move in sync
+* Own technical problems with real business and member impact, and bring structure, momentum, and clarity when the path is not obvious
+* Define and evolve APIs, integration patterns, and data contracts so product teams can move faster without compromising safety, correctness, or reuse
+* Design for scale, resiliency, observability, and operational excellence, with strong handling of failures, retries, reconciliation, auditability, and edge cases
+* Identify opportunities to turn one-off product needs into reusable platform capabilities that unlock future velocity across Lending
+* Partner closely with Product, Design, Risk, Data Science, Analytics, Finance, and Operations to translate ambiguous problems into practical, high-leverage technical solutions
+* Influence how product and platform teams work together by clarifying ownership, reducing integration friction, and improving the quality of technical decision-making across boundaries
+* Participate in on-call and incident response, and lead efforts to turn production lessons into lasting improvements in systems, tooling, and engineering practices
+* Mentor other engineers through design reviews, technical feedback, and hands-on partnership, helping raise the leadership capacity of the broader org
+* Contribute to roadmap and strategy conversations by identifying where platform investments can unlock multiple product outcomes over time
+
+**To thrive in this role, you have**
+------------------------------------
+
+* 8+ years of experience building and operating production software at scale, with a strong track record of owning backend systems end-to-end
+* Strong backend engineering fundamentals, ideally with Ruby on Rails or a comparable framework, and experience building APIs and distributed systems in production
+* Experience with transactional databases, asynchronous processing, caching, and large-scale application architecture
+* Strong system design judgment and the ability to make sound tradeoffs across correctness, scalability, resiliency, speed, and long-term maintainability
+* A track record of leading complex projects that span multiple teams, systems, or business workflows
+* Experience working in fintech, lending, banking, payments, risk, or other high-integrity domains where correctness, traceability, and operational rigor matter deeply
+* A high-ownership mindset and comfort operating in ambiguity, including the ability to create clarity, drive alignment, and move important work forward without waiting for perfect structure
+* Strong communication and collaboration skills, with the ability to influence across engineering and cross-functional teams in a low-ego, effective way
+* A product mindset and strong instincts for connecting technical decisions to member experience and business outcomes
+* Experience mentoring engineers and helping teams raise the bar on design quality, testing, operational excellence, and engineering ownership
+* Curiosity, sound judgment, and a genuine desire to understand systems deeply and improve them over time
+
+**Nice-to-have**
+----------------
+
+* Experience with lending or credit systems such as underwriting, eligibility, line assignment, limits, repayments, collections, servicing, or decisioning
+* Experience with financial platform domains such as capital markets workflows, reconciliations, ledgering, accounting interfaces, partner integrations, or bank integrations
+* Familiarity with experimentation, analytics, and data-informed systems used to safely evolve decisioning and product strategy over time
+* Experience helping product teams adopt shared platform capabilities through strong APIs, abstractions, internal tooling, or platform patterns
+
+#LI-AC2 #LI-Hybrid
+
+**A little about us**
+---------------------
+
+At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank\*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.
+
+We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.
+
+We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.
+
+We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.
+
+Because if we don't—who will?
+
+* Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.
+
+**What we offer for our full-time, regular employees**
+------------------------------------------------------
+
+* Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.
+* Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.
+* ✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.
+* Generous vacation policy and company-wide paid days off
+* 1% of your time off to support local community organizations of your choice
+* Annual wellness stipend to use towards eligible wellness related expenses
+* Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents
+* Access to family planning reimbursement
+* A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress
+
+  
+
+We know that great work can't be done without a diverse team and inclusive environment. That's why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.
+
+Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact: [email]
+
+To learn more about how Chime collects and uses your personal information during the application process, please see the Chime Applicant Privacy Notice.",,https://www.indeed.com/cmp/Chime-5,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/d3c50302d9d6c1cf63eae2fd148bf040,http://www.chime.com/,"San Francisco, CA","1,001 to 5,000",Decline to state,"Chime was created because we believe everyone can unlock financial progress, and we want to develop solutions and services to empower people to succeed. ",,,3.9,10.0,,
+in-fd3400dece3ff913,indeed,https://www.indeed.com/viewjob?jk=fd3400dece3ff913,https://grnh.se/vy86002v1us,Software Engineer - Pre-Trade Analytics,Clear Street,"New York, NY, USA",2026-11-30,,direct_data,yearly,170000.0,220000.0,USD,False,,,,,"**About Clear Street:**
+
+  
+
+Clear Street's mission is to give every sophisticated investor access to every asset, in every market, through a unified platform built for speed, transparency and scale.
+
+We give our clients the technology, tools, and service once reserved for the largest institutions, rebuilt with modern infrastructure. Our single, cloud-native, end-to-end capital markets platform powers investor growth today and is transforming how they can interact with markets tomorrow.
+
+For more information, visit https://clearstreet.io.
+
+  
+
+**The Role**:
+
+As a Senior Software Engineer, you will play a foundational role in building our platform for creating, publishing, and maintaining custom baskets. You'll also help build a strategy builder that uses AI to generate algorithmic baskets, and integrate with our trading systems to execute trades.
+
+You'll join a team of passionate, collaborative engineers tackling non-trivial problems that demand careful trade-off analysis, clean system design, and efficient implementation. You will work across the full stack, from data ingestion and processing pipelines to AI-driven analytics and client-facing API layers, on a high-SLA financial platform built to the highest engineering standards. You will help evolve our technical standards and best practices, and promote a culture of excellence.
+
+  
+
+**The Team:**
+
+Our team is composed of highly talented, motivated engineers passionate about pushing the boundaries of financial technology. Together, we are building a platform at the forefront of technological innovation that will serve institutional clients globally. As a member of our team, you will work with cutting-edge technologies, collaborate with colleagues from diverse backgrounds, and make a meaningful impact on the financial industry. We value creativity, innovation, and a strong work ethic, and are committed to giving every team member the support and resources they need to succeed.
+
+  
+
+**Requirements:**
+
+* You have 5+ years of professional experience building highly scalable backend services in Java or Python.
+  + **Python:** deep fluency in FastAPI, Pydantic, and async patterns.
+  + **Java:** high-concurrency, high-performance, real-time systems; Spring Boot; and strong API design.
+* You've also worked with relational databases such as PostgreSQL and with data processing libraries. Proficiency in one language is required; experience in both is a strong plus.
+* You are fluent in AI-assisted development workflows, leveraging tools such as Claude Code to accelerate delivery, and are comfortable with Spec-Driven Development (SDD).
+* You take end-to-end ownership of problems. Given a complex or ambiguous requirement, you can independently define the approach, navigate trade-offs, and drive a solution from initial design and coding through production delivery without hand-holding at each step.
+* You can clearly articulate the nuances of system design and architectural paradigms to both engineers and non-technical stakeholders.
+* You prioritize end-user experience, and it shows in your API design, functionality, and performance.
+* You have a strong command of design patterns, data structures, and algorithms.
+* You will help mentor team members, define engineering standards, and drive a system design approach to building new services.
+* You are comfortable working in, or learning, domains such as financial risk or pre-trade analytics. A strong plus: exposure to finance with an understanding of instruments and concepts such as swaps, custom baskets, the trade lifecycle, performance calculations and attribution, and factor models.
+
+  
+
+**We offer:**
+
+* The opportunity to join a growing team where you can make a real difference.
+* A modern, high-quality codebase with minimal technical debt and significant room to build new services and features.
+* A team that embraces AI assistance and pairs it with a strong focus on DevOps, observability, and CI/CD best practices.
+* A meritocratic culture that champions collaboration and rewards impact.
+* Competitive compensation, benefits, and perks.
+
+  
+
+The Base Salary Range is $170,000 - $220,000. These ranges are representative of the starting base salaries for this role at Clear Street. Which range a candidate fits into and where a candidate falls in the range will be based on job related factors such as relevant experience, skills, and location. These ranges represent Base Salary only, which is just one element of Clear Street's total compensation. The ranges stated do not include other factors of total compensation such as bonuses or equity.
+
+At Clear Street, we offer competitive compensation packages, company equity, 401k matching, gender neutral parental leave, and full medical, dental and vision insurance. Our belief has always been that we are better as a business when we are all together in person. We are requiring employees to be in the office 4 days per week. In-office benefits include lunch stipends, fully stocked kitchens, happy hours, a great location, and amazing views.
+
+Our top priority is our people. We're continuously investing in a culture that promotes collaboration. We help each other through challenges and celebrate each other's successes. We believe that modern workplaces succeed by virtue of having high-performance workforces that are diverse — in ideas, in cultures, and in experiences. We put in the effort to make such a workplace a daily reality and are proud to be an equal opportunity employer. #LI-Hybrid",,https://www.indeed.com/cmp/Clear-Street,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/ff5a5f2c405af287089cc24f9d374d99,http://clearstreet.io,"4 World Trade Center Fl 45, New York, New York, 10007",201 to 500,,"Markets, Simplified. Our fast, efficient, cloud-native platform gives clients better access to capital markets.",,,4.5,2.0,,
+in-c5dd6e1c6a5c3f37,indeed,https://www.indeed.com/viewjob?jk=c5dd6e1c6a5c3f37,https://grnh.se/5nhj7d9l7us,Finance Analyst,The Lockwood Group,"Stamford, CT, USA",2026-12-01,,,,,,,False,,,,,"This position will be based in our Stamford, CT office with the opportunity to work remotely 2 days per week.
+
+**About Lockwood**: Lockwood collaborates with clients in the pharmaceutical, biotech, and medical device industries to identify effective, holistic, science-based strategies to address their objectives through medical communications. Our clients count on us to challenge their assumptions and help them creatively navigate around obstacles. From strategy through execution, we focus on accuracy, transparency, and scientific value to create programs that are evidence-based, clinically relevant, and contribute to the development of our clients' brands. Over a third of our staff hold advanced scientific or medical degrees, and most work from where they live. Because our flexible structure provides better work-life balance, we attract the best talent, facilitate their best work, and as a result, are more responsive to our clients, wherever and whenever they do business.
+
+**Summary**: The Finance Analyst is responsible for developing and enhancing complex financial models and reporting tools. This role involves conducting in-depth financial analysis, supporting continuous process improvements, and delivering actionable insights to internal teams and leadership. The person in this role effectively communicates and collaborates with account teams and provides training on best practices. Success in this role requires strong analytical and communication skills, a proactive problem-solving mindset, and the ability to thrive in a dynamic, fast-paced environment while managing relationships across all levels of the organization.
+
+**Key Responsibilities:**
+
+* Develop and enhance complex financial models, reporting templates, and processes to improve reporting accuracy and efficiency and support strategic initiatives.
+* Support continuous improvement of financial processes and infrastructure
+* Analyze and translate financial data reviews into actionable insights, and strategic recommendations to leadership and support internal account teams.
+* Ensure expectations are met for internal and client reporting processes by maintaining ongoing communication with account team members, and troubleshooting as necessary.
+* Provide training where necessary to ensure best practices are followed.
+* Assist in preparing presentations for internal stakeholders.
+
+**Education:** Bachelor's degree in Finance, Accounting, Economics or a related field required.
+
+**Professional Skills and Requirements:**
+
+* 2–5 years of experience in financial analysis or related role; agency experience is a plus.
+* Strong Excel and financial modeling skills;
+* Familiarity with BI tools (especially PowerBI) is a plus",,https://www.indeed.com/cmp/The-Lockwood-Group,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/8bbac679c5b5b04cc1d1ac052c2e89ee,http://www.thelockwoodgrp.com,Stamford,11 to 50,$1M to $5M (USD),,,,3.8,9.0,,
+in-01e1713995e1ea46,indeed,https://www.indeed.com/viewjob?jk=01e1713995e1ea46,https://careers.kearneyco.com/jobs/5214/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f,Spring 2027 Internship Program - Kearney Technology Group Internship,Kearney & Company,"Remote, USA",2026-12-01,internship,direct_data,hourly,18.0,28.0,USD,True,,,,,"Overview:
+
+Exclusively focused on the Government, Kearney & Company provides financial services, including auditing, consulting, and technology services. Our commitment to our employees and clients as well as to dedication and trust, critical values to our Firm, have led to Kearney’s recognition as one of the leading accounting firms in the country. Based on our employees’ feedback, we are also consistently rated a Best Place to Work. Employment at Kearney means a flexible, collaborative, and open-minded work environment. We hope it is your “first easy decision.” Learn more at www.kearneyco.com/careers.
+
+The expected salary range for this position is between $18 and $28/hour. This range is representative of base pay only and does not include overtime pay for hours worked over 40 per week. Actual compensation (meeting or exceeding the range) will be determined based on specific experience, work location, previous internship experience with Kearney, clearance level, and other factors permitted by law.
+
+Responsibilities:
+
+Kearney & Company is seeking students majoring in Computer Science, Computer Engineering, Data Analytics, Data Science, Financial Mathematics, or Statistics (or other synonym for IT related major) for our **Kearney Technology Group (KTG) Spring Internship Program**. The Kearney & Company Internship Program offers a dynamic experience which includes teamwork on federal client sites (depending on the assignment), the opportunity to contribute to and learn about the workplace, and the chance to build a larger professional network. Participation in Kearney’s Internship Program also includes an Intern led company-wide community service project. Depending on the engagement, there are specific audits that may require travel throughout the United States and the DC metropolitan area. As a Kearney Technology Group Intern, you will join our Kearney Technology Group (KTG) to work with our audit teams as they leverage data analytics to improve audit efficiency and quality. This is a unique role for you to get heavily involved in both financial and operational management and data analytics process and make an immediate impact working closely with audit teams to help establish and build strong client relationships.
+
+**Additional details about our Internship Program include:**
+
+* Highly competitive pay
+* Flexible schedule to accommodate classes
+* Opportunities to participate in company-wide events and social activities with Kearney Team Members
+
+Qualifications:
+
+**Required Qualifications:**
+
+* Must currently be in Sophomore, Junior, or Senior pursuing a 5th year standing in an accredited college/university working toward a BA/BS degree in Computer Science, Computer Engineering, Data Analytics, Data Science, Financial Mathematics, or Statistics (or other synonym for IT related major)
+* Must have been a 2026 Summer Kearney & Company Intern
+* Ability to obtain and maintain an interim U.S. Secret security clearance (requires U.S. citizenship)
+* Excellent verbal and written communication skills
+
+#LI-DNP
+
+**#WhyKearney?**
+
+* Check out testimonials from some of our prior Kearney & Company Interns from years in the past
+  + CLICK HERE TO LEARN MORE
+
+The family friendly culture, exciting work, and rewarding environment at Kearney & Company is celebrated through a variety of accomplishments:
+
+* Top 100 CPA Firms in the United States – Accounting Today
+* Top 500 Entry Level Employers in the U.S. – CollegeGrad.com
+* Top 200 Intern Employers in the U.S. – CollegeGrad.com
+* Top 100 Employer – THE BLACK COLLEGIAN
+* Top 50 “Best for Vets” Employer – Military Times EDGE Magazine
+* Best Place to Work – Washington Business Journal AND Virginia Business
+
+EEO Notice:
+
+Work location is subject to change based on client requirements.
+
+**Applicants have rights under Federal Employment Laws**
+
+**EEO Notice and Applicant Accommodation Requests**
+
+Kearney & Company is an Equal Opportunity Employer and will consider all qualified applicants without regard to race, color, national origin, ethnicity, ancestry, genetic information, religion, sex, gender, gender identity, sexual orientation, marital status, pregnancy, childbirth, any medical condition related to pregnancy or childbirth, age, disability, protected veteran status, relationship or association to a protected veteran, or any other characteristic protected by local, state or federal laws, rules or regulation. Click here for more information on Kearney’s EEO Policy.  
+  
+If you would like to request a reasonable accommodation, regarding accessibility of our website, a modification or adjustment of the job application or interview process due to a disability, please call 703-236-2391 or email [email] Please be advised that this contact information is for accommodation requests only and cannot be used to inquire about the status of an application.
+
+**Family and Medical Leave Act (FMLA)**
+
+FMLA is designed to help employees balance their work and family responsibilities by allowing them to take reasonable unpaid leave for certain family and medical reasons. Kearney & Company provides eligible employees with up to 12 weeks of unpaid, job-protected leave per year. Military family leave is available for up to 26 weeks under FMLA. Click here to learn more.
+
+**Employee Polygraph Protection Act (EPPA)**
+
+The EPPA prohibits most private employers from using lie detector tests either for pre-employment screening or during the course of employment. Kearney & Company adheres all provisions of the EPPA. Click here to learn more.",Consulting And Business Services,https://www.indeed.com/cmp/Kearney-&-Company,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/c6f180be119bc65050edfa52d71f3d67,http://www.kearneyco.com/,"1701 Duke Street, Suite #500
+Alexandria, VA 22314","501 to 1,000",$100M to $500M (USD),"Established in 1985, Kearney & Company is the largest Certified Public Accounting (CPA)firm in the country focused exclusively on the Federal Government. Kearney provides financial management service",,,4.4,65.0,,
+in-0766151c288d00b1,indeed,https://www.indeed.com/viewjob?jk=0766151c288d00b1,,Artificial Intelligence Intern,KickAss Refrigeration and Electric,"Remote, USA",2026-11-28,"temporary, parttime, contract, internship",direct_data,hourly,20.0,22.0,USD,True,,,,,"As described before.implement centralized ai agent.knowledge based for specific business.one business at a time.responsible for following up with customers to make sure that centralized AI agent is trained accordingly and exactly to what customer is looking for
+
+Pay: $20.00 - $22.00 per hour
+
+Benefits:
+
+* Flexible schedule
+
+Work Location: Remote",,https://www.indeed.com/cmp/Kickass-Refrigeration-and-Electric,,,,,,,,,,,,
+in-e6548b3fbe4d6376,indeed,https://www.indeed.com/viewjob?jk=e6548b3fbe4d6376,https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2398016&lang=en,Software Engineer,Optum,"Eden Prairie, MN, USA",2026-12-01,fulltime,direct_data,yearly,72800.0,130000.0,USD,True,,,,,"Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, and data they need to feel their best. Here, you will find a culture guided by diversity and inclusion, talented peers, comprehensive benefits, and career development opportunities. Come make an impact on the communities we serve as you help us advance health equity on a global scale. Join us to start **Caring. Connecting. Growing together.**
+
+As a **Software Engineer** within our technology organization, you will contribute to designing, coding, testing, and supporting high-performing, enterprise-level software applications. In this role, you will collaborate on solutions, optimize platform architecture, and deliver impactful technology improvements. You will leverage enterprise-approved AI tools and emerging technology trends to streamline daily development workflows, automate tasks, and continuously enhance solution quality.
+
+You'll enjoy the flexibility to telecommute\* as you take on some tough challenges.
+
+**Primary Responsibilities:**
+
+* Lead the design and development of scalable Agentic AI solutions, leveraging LLMs, AI agents, orchestration frameworks, and modern cloud-native architectures
+* Own the end-to-end lifecycle of AI applications, from solution design and development to deployment, monitoring, and continuous optimization
+* Design and implement multi-agent workflows, tool-calling capabilities, and enterprise integrations to automate complex business processes
+* Architect and maintain robust backend services using Python frameworks ( FastAPI, DJango, Flask etc.) focusing on scalability, security, and reliability
+* Develop and integrate Retrieval Augmented Generation (RAG), knowledge retrieval, and contextual AI capabilities to improve agent effectiveness and accuracy
+* Build intuitive front-end experiences using React.js and conversational interfaces to enable seamless user interactions with AI solutions
+* Design secure, cloud-native AI platforms on Azure and Google Cloud, ensuring compliance, governance, and operational excellence
+* Evaluate existing systems and recommend architectural improvements to support scalability, agent interoperability, observability, and future AI capabilities
+* Collaborate with Product Owners, Architects, SMEs, and business stakeholders to translate business requirements into AI-driven solutions
+* Lead technical design reviews, architecture walkthroughs, and proof-of-concepts to validate solution approaches and technology choices
+* Establish testing strategies covering agent behavior validation, integration testing, performance testing, and responsible AI considerations
+* Provide production support for AI applications, including troubleshooting, root cause analysis, prompt optimization, and model performance tuning
+* Implement monitoring, observability, and feedback mechanisms to continuously improve AI system quality, reliability, and user experience
+* Manage delivery priorities across Agile teams while balancing innovation, technical debt reduction, and operational commitments
+* Stay current with advancements in LLMs, Agentic AI frameworks, RAG architectures, MCP, AI governance, and cloud AI services
+* Drive innovation through experimentation with emerging AI tools, orchestration frameworks, and automation techniques that improve business outcomes and engineering efficiency
+* Mentor engineers and contribute to AI engineering best practices, reusable frameworks, and enterprise standards for agent development
+* Manage task priorities effectively within Agile frameworks
+* Stay current with emerging AI/ML technologies and industry trends
+* Drive innovation by exploring new tools and techniques to improve scalability and performance
+* Comply with company policies, including flexibility in work location and team assignments
+* Design, develop, and deploy AI-powered solutions to address complex business challenges with emphasis on responsible use of AI
+
+You'll be rewarded and recognized for your performance in an environment that will challenge you and give you clear directions on what it takes to succeed in your role as well as provide development for other roles you may be interested in.
+
+**Required Qualifications:**
+
+* 4+ years of hands-on experience with building, deploying, and maintaining cloud applications. (Eg, AWS, GCP, Azure)
+* 3+ years of experience designing, building, and integrating RESTful APIs and microservices
+* 2+ years of Python experience
+* 1+ years of experience developing, integrating, or utilizing AI-driven tools, services, or models within software applications or developer workflows
+* 1+ years of experience using AI tools like Co-pilot, Claud etc.
+* 1+ years of experience developing conversational AI solutions (chatbots or voice bots) using deterministic platforms (e.g., AWS Lex) or generative AI services (e.g., Amazon Bedrock, Bedrock AgentCore, or similar agent orchestration frameworks (e.g.-Google ADK)
+* 1 years of experience with Langchain
+
+**Preferred Qualifications:**
+
+* Bachelor's degree in Computer Science, Software Engineering, Information Systems
+* Human-in-the-loop agent design
+* Agent evaluation, observability, and monitoring
+* Experience across software development lifecycle
+* Proven ability to leverage and guide teams in adopting coding assistants such as GitHub Copilot to enhance productivity and code quality
+* Strong communication and presentation skills
+* All Telecommuters will be required to adhere to UnitedHealth Group's Telecommuter Policy.
+
+Pay is based on several factors including but not limited to local labor markets, education, work experience, certifications, etc. In addition to your salary, we offer benefits such as, a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). No matter where or when you begin a career with us, you'll find a far-reaching choice of benefits and incentives. The salary for this role will range from $72,800 to $130,000 annually based on full-time employment. We comply with all minimum wage laws as applicable.
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+***Application Deadline:*** *This will be posted for a minimum of 2 business days or until a sufficient candidate pool has been collected. Job posting may come down early due to volume of applicants.*
+
+*At UnitedHealth Group, our mission is to help people live healthier lives and make the health system work better for everyone. We believe everyone-of every race, gender, sexuality, age, location, and income-deserves the opportunity to live their healthiest life. Today, however, there are still far too many barriers to good health which are disproportionately experienced by people of color, historically marginalized groups, and those with lower incomes. We are committed to mitigating our impact on the environment and enabling and delivering equitable care that addresses health disparities and improves health outcomes - an enterprise priority reflected in our mission.*
+
+*UnitedHealth Group is an Equal Employment Opportunity employer under applicable law and qualified applicants will receive consideration for employment without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, or protected veteran status, or any other characteristic protected by local, state, or federal laws, rules, or regulations.*
+
+*UnitedHealth Group is a drug-free workplace. Candidates are required to pass a drug test before beginning employment.*
+
+#RPO #GREEN",,https://www.indeed.com/cmp/Optum,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/fda00a1dbb2aaebea6d386695d0294c2,https://www.optum.com,"Eden Prairie, MN","10,000+",more than $10B (USD),,,,3.3,11773.0,,
+in-99b3d031efdde4db,indeed,https://www.indeed.com/viewjob?jk=99b3d031efdde4db,https://jobs.cake.com/jobs/backend-engineer-remote,Backend Engineer (Remote - Balkans & Philippines only) Remote,CAKE.com,"Remote, USA",2026-11-30,,,,,,,True,,,,,"### **Remote**
+
+Join our unicorn team as a Backend Engineer and help us redefine global productivity through world-class software.
+
+We are building an AI-native engineering culture. Alongside strong core Java skills, we look for backend engineers who actively leverage modern AI tools to code faster, smarter, and more efficiently.
+
+**Who We Are**
+--------------
+
+CAKE.com is a unicorn product-based company with a global presence in North America (USA), Europe (primarily in the Balkans), and Asia (Philippines).
+
+We build products that powers millions worldwide, including:
+
+-Clockify – The world’s #1 time tracker, trusted by companies like Hewlett-Packard Enterprise, American Express, Amazon and many more.
+-Pumble – The all-in-one team communication app.
+-Plaky – A task management software for simple & visual project planning.
+
+**What You’ll Do**
+------------------
+
+* Design, develop, test, document, deliver and monitor our modern Java web application.
+* Drive best practice, quality, and consistency in the codebases through code reviews and system design analysis.
+* Identify opportunities to improve development methodologies and fine-tune our internal processes.
+* Integrate modern AI coding assistants and automation tools into your daily workflow to optimize code quality, streamline testing, and speed up execution.
+* Proactively support non-engineering teams (Support, Design, Sales) in understanding our software and products.
+
+**Must-Haves**
+--------------
+
+* 5+ years of commercial experience in Java software development, using the full Java application stack.
+* Strong skills with Spring.
+* Strong understanding of OOP and design patterns.
+* Experience working with SQL databases.
+* Experience with Hibernate.
+* Hands-on experience using AI coding tools to enhance daily development, debugging, and code generation.
+* Bachelor's degree in Computer Science or equivalent work experience.
+* Excellent written and verbal English communication skills.
+* **Must be currently based in and legally eligible to work remotely from the Balkan region or the Philippines.**
+
+**Nice-to-Haves**
+-----------------
+
+* Experience with agile development methodologies.
+* Experience working on SaaS products.
+* Experience with CI/CD and DevOps tools.
+* Proficiency with Linux or Unix, including writing shell scripts.
+* Knowledge of AWS cloud.
+* Working knowledge of modern HTML, CSS, and JavaScript.
+* Experience with PostgreSQL.
+* Experience with distributed architectures.
+* Experience with Node.js.
+
+**Life at CAKE.com**
+--------------------
+
+* Innovative Environment – Work with top tech talent on cutting-edge products.
+* Work-Life Balance – No overtime, work on weekends and no late working hours.
+* B2B contractor model and generous leave credits – 22 vacation days + 10 sick days yearly.
+* Continuous Learning – In-house learning programs, tech lectures, knowledge sharing.
+* Remote Work Set-up – Enjoy the flexibility of working from home with a provided laptop equipment to support your work.",,https://www.indeed.com/cmp/Cake.com,,,,,,,,,,,,
+in-e0d73ce4881c8b3f,indeed,https://www.indeed.com/viewjob?jk=e0d73ce4881c8b3f,https://jobs.ashbyhq.com/distributor-wire-cable/399cf803-7d89-45a6-9d26-20f94669507d?utm_source=LK47jZDvM6,Pricing Analyst,Distributor Wire and Cable,"Remote, USA",2026-12-01,fulltime,direct_data,yearly,78000.0,82000.0,USD,True,,,,,"**What you will be doing:**
+
+* Serve as a liaison between sales, procurement, and finance to keep pricing goals current, including working with sales managers on customer pricing and discount decisions
+* Support the Pricing and Analytics Manager in developing and executing a data-driven pricing strategy aligned with company goals, including recommending margin targets by customer segment
+* Monitor, track and evaluate the daily performance of pricing on individual part numbers as well as entire product groups and share relevant data and trends with key stakeholders
+* Process copper and vendor cost updates and pass them through to sell prices on a set schedule, tracking the lag between cost and price changes
+* Maintain accurate price files and clean up pricing data in Acumatica
+* Provide pricing support to Account Managers on customer quotes
+* Produce a monthly report of discount overrides by Account Manager and customer for sales leaders, and manage approvals for orders below margin floors
+* Identify discounts not justified by customer volume and reprice low-margin and slow-moving SKUs
+* Own automated pricing tools, including setting their rules and validating their inputs
+* Utilize data analytical tools to create and present interactive dashboards and reports for stakeholders.
+* Conduct competitor analysis to identify pricing opportunities and threats.
+* Monitor and evaluate pricing performance metrics to recommend adjustments as necessary.
+* Assist in the development of pricing policies and strategies based on comprehensive analysis.
+* Partner with the FP&A team on monthly gross margin variance analysis (price, volume, cost, and mix bridges) to explain performance drivers to leadership.
+* Support quarterly forecasting, annual budgeting, and ad-hoc financial modeling related to revenue, commodity cost impacts, and customer profitability.
+* As automated pricing rules mature, take on broader cross-functional financial analysis projects to support strategic decision-making across the business.
+* Perform other duties as assigned.
+
+**Requirements:**
+
+* Bachelor’s degree in Finance, Economics, Mathematics, Statistics, or a related field, preferred
+* 2+ years of experience in pricing analysis, FP&A, commercial finance, or similar analytical roles.
+* Successful track record of driving pricing transformation and execution
+* Demonstrated experience building financial models, analyzing gross margin drivers, or executing pricing strategies.
+* Proven experience as a Pricing Analyst or similar role.
+* Ability to look at strategic and long-term consequences of pricing actions
+* Strong project management skills and experience driving cross-functional pricing initiatives.
+* Solid understanding of corporate finance fundamentals, P&L mechanics, and price/volume/mix variance analysis.
+* Strong financial modeling skills in Excel, with the adaptability to pivot between granular pricing execution and big-picture financial forecasting.
+* SQL server and database structure experience is a plus.
+* Familiarity with Acumatica, Looker or similar BI tools is a plus.
+* Understanding of copper commodity pricing and vendor cost structures in wire and cable distribution is a plus.
+* Strong analytical skills with attention to detail.
+* Excellent communication and presentation skills.
+* Ability to work independently and collaboratively in a fast-paced environment.
+* Must be willing to travel up to 5% annually.
+* Must be able to pass a background check and drug screen
+
+**Salary:** $78,000-$82,000/yr and eligible for bonus
+
+**Some reasons you want to work at DWC**
+
+* Medical, Dental, Vision Insurance
+* Company paid Life
+* Voluntary life, short- and long-term disability
+* 401k
+* Excellent time off options
+* Caring family
+* The work that you do matters
+
+Distributor Wire & Cable is an equal opportunity employer
+
+Compensation Range: $78K - $82K",,https://www.indeed.com/cmp/Distributor-Wire-and-Cable,,,,,,,,,3.0,7.0,,
+gd-1010340529346,glassdoor,https://www.glassdoor.com/job-listing/j?jl=1010340529346,,Fullstack Java Developer (contract),Wells Fargo,"Woodbridge, NJ, USA",2026-12-01,contract,direct_data,yearly,102496.0,161329.0,USD,False,,,organic,,"**Description**
+
+**Title****:** Full-Stack Software Engineer
+
+**Location****:: Iselin, NJ**
+
+**Duration****:** 12 months
+
+**Work Engagement****:** W2
+
+**Work Schedule**: Hybrid 3 days in office/2 days remote
+
+**Benefits on offer for this contract position**: Health Insurance, Life insurance, 401K and Voluntary Benefits
+
+**Summary:**
+
+In this contingent resource assignment, you may: Consult on or participate in moderately complex initiatives and deliverables within Software Engineering and contribute to large-scale planning related to Software Engineering deliverables. Review and analyze moderately complex Software Engineering challenges that require an in-depth evaluation of variable factors. Contribute to the resolution of moderately complex issues and consult with others to meet Software Engineering deliverables while leveraging solid understanding of the function, policies, procedures, and compliance requirements. Collaborate with client personnel in Software Engineering. Required Qualifications: Software Engineering experience, or equivalent demonstrated through one or a combination of the following: work or consulting experience, training, military experience, education.
+
+**Key Responsibilities:**
+
+*End‑to‑End Full‑Stack Development*  
+Design, build, test, and deploy full-stack applications across UI, backend, and data layers.  
+Own features from technical design through production release, ensuring performance, security, and operational readiness.  
+Deliver complex, enterprise-grade builds independently while meeting engineering and security standards.  
+  
+*Frontend / UI Engineering*  
+Build modern, responsive, accessible UI experiences using React, JavaScript/TypeScript, HTML5, and CSS3.  
+Develop reusable components, shared libraries, and scalable UI architecture patterns.  
+Optimize for performance, usability, and cross‑browser reliability.  
+  
+*Backend Engineering*  
+Develop scalable backend services using Java, Spring Boot, Spring MVC, Spring Security, Hibernate/JPA.  
+Build and maintain high‑quality RESTful APIs integrating UI, data, and downstream systems.  
+Implement secure coding practices, authentication/authorization, and enterprise API governance.  
+  
+*Graph Databases & Data Integration*  
+Design and implement graph data models (Neo4j or equivalent) for complex, relationship‑heavy domains.  
+Develop and optimize graph queries and integrate graph data within backend services.  
+Work across SQL (MSSQL) and NoSQL (MongoDB) ecosystems within hybrid architectures.  
+  
+*DevOps, Cloud & Platform Engineering*  
+Contribute to and enhance CI/CD pipelines using Git, Maven, Jenkins, Docker, and OpenShift (OCP).  
+Deploy and operate applications in AWS and enterprise container platforms.  
+Improve system reliability, scalability, monitoring, and overall developer productivity.  
+  
+*Technical Leadership & Collaboration*  
+Lead technical design sessions, architecture reviews, and proof‑of‑concept (POC) initiatives.  
+Partner closely with product, platform, data, and AI teams across Consumer Technologies – UCDP.  
+Mentor engineers through code reviews, design guidance, and best‑practice evangelism while staying hands‑on.
+
+**Key Requirements:**
+
+* Applicants must be authorized to work for ANY employer in the U.S. This position is not eligible for visa sponsorship.
+
+* Bachelor’s or Master’s in Computer Science, Computer Engineering, Computer Applications, or related technical field.
+* Professional software engineering experience.
+* Strong frontend experience: React, JavaScript/TypeScript, HTML5, CSS3.
+* Strong backend experience: Java, Spring Boot, Spring MVC, Spring Security, Hibernate/JPA.
+* Proven experience designing and building RESTful APIs.
+* Database expertise with SQL Server and MongoDB.
+* Proficiency with Git, Maven, Jenkins, Docker.
+* Demonstrated ability to independently deliver large, complex solutions in an enterprise environment.
+
+**Preferred / Nice‑to‑Have**  
+Hands‑on experience with graph databases (Neo4j, Aura).  
+Experience designing knowledge graphs or relationship‑driven models.  
+Exposure to AI or GenAI-enabled applications and data platforms.  
+Experience with Kubernetes, OpenShift, and enterprise observability tools.  
+Background supporting large-scale consumer or data platform environments.",Banking & Lending,https://www.glassdoor.com/Overview/W-EI_IE8876.htm,https://media.glassdoor.com/sql/8876/wells-fargo-squareLogo-1783696136572.png,https://www.wellsfargojobs.com/en/well-life/,"San Francisco, CA",10000+ Employees,$10+ billion (USD),"Are you looking for more? Find it here.
+At Wells Fargo, we're more than a financial services leader – we’re a global trailblazer committed to driving innovation, empowering communities, and helping our customers succeed. We believe that a meaningful career is much more than just a job – it’s about finding all of the elements to help you thrive, in one place. Living the Well Life means you’re supported in life, not just work. It means having robust benefits, competitive compensation, and programs designed to help you find work-life balance and well-being. You’ll be rewarded for investing in your community, celebrated for being your authentic self, and empowered to grow. And we’re recognized for it — Wells Fargo continues to rank on the LinkedIn Top Companies lists of best workplaces “to grow your career.”
+
+Learn more at www.wellsfargojobs.com.
+
+Wells Fargo & Company (NYSE: WFC) is a leading financial services company that has approximately $2.3 trillion in assets. We provide a diversified set of banking, investment and mortgage products and services, as well as consumer and commercial finance, through our four reportable operating segments: Consumer Banking and Lending, Commercial Banking, Corporate and Investment Banking, and Wealth & Investment Management. Wells Fargo ranked No. 38 on Fortune’s 2026 rankings of America’s largest corporations. 
+
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other legally protected characteristic.",,,3.5,,,
+gd-1010340441118,glassdoor,https://www.glassdoor.com/job-listing/j?jl=1010340441118,,"Staff Software Engineer, Backend",Salesforce,"New York, NY, USA",2026-12-01,fulltime,direct_data,yearly,197300.0,344700.0,USD,False,,,organic,,"*To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.*
+
+Job Category
+
+Software Engineering
+
+Job Details
+
+**About Salesforce**
+
+Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.
+
+Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.
+
+**What You'll Actually Be Doing:**
+
+* **Innovate & Build:** Brainstorm with Product Managers, Designers, and fellow Engineers to conceptualize and build new enterprise security and compliance features for our massive, growing user base.
+* **Deliver Impact:** Produce high-quality code and contribute heavily to projects that secure the Slack platform and drive significant business value by unblocking enterprise adoption.
+* **System Ownership:** Actively own core security features or systems (like our SSO, SCIM, or EKM architecture), define their long-term health, and improve surrounding infrastructure.
+* **Operational Excellence:** Assist our skilled support and operations teams in triaging and resolving production issues to maintain high availability.
+* **Level Up the Team:** Mentor other engineers, provide deep code reviews, and elevate our engineering standards, tooling, and processes.
+  
+
+  
+
+**You're our Person If:**
+
+* **Experience:** 7+ years of professional experience building web applications.
+* **Technical Chops:** Proficiency in functional or imperative programming languages (e.g., PHP, Java, Python, Ruby, Go, or C).
+* **CS Fundamentals:** Solid grasp of data structures, algorithms, distributed systems, and information retrieval.
+* **Architecture & Design:** Ability to drive technical decisions, contribute to architecture discussions, and write understandable, testable, and maintainable code.
+* **Communication:** Strong ability to explain complex technical concepts to designers, support staff, and other engineers.
+  
+
+**About Slack**  
+Slack is your Digital HQ – a place where work flows between your people, systems, partners, and customers. From Fortune 100 companies to corner markets, millions of people around the world use Slack to connect their teams, unify their systems, and drive their business forward.
+  
+Slack breaks down communication silos by bringing teams and tools together in channels and Slack Connect. It empowers everyone to automate common tasks and gives people the flexibility to do their best work where, when, and how they prefer. In this digital-first era, Slack’s mission is to make people’s work lives simpler, more pleasant, and more productive.
+  
+**A taste of our scale and reach:**
+
+* **300k+** messages delivered per second
+* **1.79 trillion** messages sent on Slack to date
+* **2.65 billion** actions taken in Slack each day
+* **243 million** minutes spent per week in Huddles
+
+**200k+** paid customers (including 77% of the Fortune 100)
+
+* Daily active users spanning **150+ countries**
+
+Unleash Your Potential
+
+When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and *be your best* , and our AI agents accelerate your impact so you can *do your best* . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.
+
+Accommodations
+
+If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this Accommodations Request Form .
+
+Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our Candidate Privacy Statement for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.
+
+Posting Statement
+
+Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. Know your rights: workplace discrimination is illegal. Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.
+
+In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&#xa;&#xa;The typical base salary range for this position is $197,300 - $313,700 annually. In select cities within the San Francisco and New York City metropolitan area, the base salary range for this role is $237,700 - $344,700 annually.&#xa;&#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",Enterprise Software & Network Solutions,https://www.glassdoor.com/Overview/W-EI_IE11159.htm,https://media.glassdoor.com/sql/11159/salesforce-com-squarelogo-1413910133565.png,https://www.salesforce.com/company/careers/,"San Francisco, CA",10000+ Employees,$10+ billion (USD),"Be limitless in the agentic era.
+At Salesforce, we’re not just shaping the future. We’re turning big ideas into breakthroughs. As  the world’s trusted #1 AI CRM, our employees collaborate with AI agents to drive efficiency, growth, and workforce transformation.
+
+Our values are our superpower. We’re purpose-driven high performers, lifelong learners, and innovators shaping what’s next in AI. Ready to solve challenges with agents and lead with impact?",,,4.0,,,
+gd-1010340198535,glassdoor,https://www.glassdoor.com/job-listing/j?jl=1010340198535,,"Staff Software Engineer, Backend",Fivetran,"New York, NY, USA",2026-12-01,fulltime,direct_data,yearly,196033.0,245042.0,USD,False,,,organic,,"From Fivetran's founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We're proud that more organizations continue to leverage our technology every day to become truly data-driven.
+
+**About Us**
+
+Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we're delivering the data infrastructure layer that helps organizations move, transform, and trust their data — from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams and technology together, we're building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. It's an exciting time to join us: we're creating a company with the scale, talent, and technology to help more organizations put their data to work with greater speed, confidence, and impact. During this transition period, you may see references to both Fivetran and dbt Labs throughout our recruiting process as we integrate our teams, systems, and career sites.
+
+**About the Role**
+
+We're looking for a Staff Software Engineer, Backend to join our Reverse ETL product engineering team. Formerly Census, we were acquired in May 2025 to augment Fivetran's warehouse-first data movement product story. Now we're integrating our entire product directly into the Fivetran dashboard, bringing best-in-class data activation to every Fivetran customer. As a staff software engineer in Reverse ETL, you'll be on the front lines of integrating data activation capabilities into the Fivetran product along every dimension – authentication, billing, data model, UI and more. You'll be a senior member of a distributed, collaborative, agile team of engineers of varying experience levels and diverse backgrounds.
+
+This is a full-time position based out of our New York office. Our hybrid work model offers a blend of remote flexibility and in-person collaboration.
+
+**Technologies You'll Use**
+
+* Expertise in at least one interpreted language such as Python, Ruby on Rails, etc.
+* Hands-on experience with at least one compiled language such as C++, Kotlin, Scala, Go, Java, etc.
+* Solid understanding of relational databases (experience with data warehousing solutions (e.g., Snowflake) is a bonus)
+* Proven experience in system integration, including API consumption and development (experience with infrastructure management is a bonus)
+* Familiarity with leading cloud providers, such as GCP, AWS, or Azure
+* Experience being on-call
+
+**What You'll Do**
+
+* Make contributions to all parts of our tech stack, which comprises Ruby on Rails, Typescript, Vue, and AWS.
+* Be comfortable ""filling in the gaps"" in product / design specs. The prospect of being able to prototype to test ideas out before committing to building is exciting to you.
+* Work closely with our product team, leaders, and customers to help design and develop features that make Fivetran the one-stop shop for data activation.
+* Mentor early-career engineers, perform thoughtful and constructive code reviews, advise on best practices, provide project-level leadership, operate across teams, departments, and time zones.
+* Lead major projects, from driving research spikes, to writing and socializing design documents, to planning the implementation and rollout
+
+**Skills We're Looking For**
+
+* Can build things end-to-end. Our engineers build, deploy and maintain their code.
+* Is adept with data, backend systems, APIs, and UI components.
+* Is customer-focused, with an eye for building delightful product experiences and developer experiences.
+* Approaches new problems with a scrappy optimism, with a bias towards action.
+* Thrives in ambiguous environments where you get to work directly with customers and make decisions that build trust and have a huge impact on the business.
+* Present and available online for synchronous and asynchronous collaboration with a team distributed across North America.
+
+  
+
+#LI-HYBRID #LI-AM1
+
+**Perks and Benefits**
+
+* 100% employer-paid medical insurance**\***
+* Generous paid time away from work, including paid vacation or flexible/unlimited vacation depending on role and country, plus paid sick time, inclusive parental leave, paid holidays, including a year-end Global Week of Rest, and volunteer days off.
+* RSU stock grants\*
+* Professional development and training opportunities
+* Company virtual happy hours, free food, and fun team-building activities
+* Monthly cell phone stipend
+* Access to an innovative mental health support platform that offers personalized care and resources in areas such as: therapy, coaching, and self-guided mindfulness exercises for all covered employees and their covered dependents.
+
+* *May vary by country and worker type - please reach out to your recruiter for more information*
+
+*Click* *here* *to learn more about Fivetran's Benefits by Region.*
+
+We're honored to be valued at over $5.6 billion, but more importantly, we're proud of our core values of Get Stuck In, Do the Right Thing, and One Team, One Dream. Read about us in Forbes.
+
+Fivetran brings together high-quality talent across the globe to make data access as easy and reliable as electricity for our customers. We value and recognize that our customers benefit from having innovative teams made of people from many backgrounds, experiences, and identities. Fivetran promotes diversity, equity, inclusion & belonging through attracting, recruiting, developing, and retaining a diverse workforce, not only because it is the right thing to do, but because it helps us build a world-class company to better serve our customers, our people and our communities.
+
+To learn more about Fivetran's culture and what it's like to be part of the team, click here and enjoy our video.
+
+To learn more about our candidate privacy policy, you can read our statement here.
+
+*We are committed to ensuring that all candidates have an equal opportunity to participate in our interview process. If you require accommodations at any stage of the process due to a disability, medical condition, or any other circumstance, please don't hesitate to submit your request by filling out this* *form**. We will work with you to provide reasonable accommodations to facilitate your participation and ensure a fair and accessible interview experience. Your request and any information provided will be kept confidential and will not impact your candidacy. We look forward to hearing from you and accommodating your needs to the best of our ability.*",Internet & Web Services,https://www.glassdoor.com/Overview/W-EI_IE1415980.htm,https://media.glassdoor.com/sql/1415980/fivetran-squareLogo-1656708973967.png,http://www.fivetran.com,"Oakland, CA",1001 to 5000 Employees,$100 to $500 million (USD),"Fivetran + dbt Labs is the global leader in modern data integration. Our mission is to make access to data as simple and reliable as electricity. Built for the cloud, Fivetran + dbt Labs enables data teams to effortlessly centralize and transform data from hundreds of SaaS and on-prem data sources into high-performance cloud destinations. Fast-moving startups and the world’s largest companies use Fivetran + dbt Labs to accelerate modern analytics and operational efficiency, fueling data-driven business growth. Fivetran + dbt Labs is headquartered in Oakland, California, with offices around the world. For more info, visit fivetran.com.",,,3.2,,,
+gd-1010340183401,glassdoor,https://www.glassdoor.com/job-listing/j?jl=1010340183401,,"Senior Software Engineer, Lending","Chime Financial, Inc","New York, NY, USA",2026-12-01,fulltime,direct_data,yearly,164000.0,259000.0,USD,False,,,organic,,"**About the role**
+------------------
+
+Chime's Lending org builds the products and platforms that give members access to fair, transparent credit and liquidity when they need it most, from Earned Wage Access through MyPay, to flexible overdraft with SpotMe, to longer-term Instant Loans, and the platforms that power credit decisions, funding, repayments, and servicing behind the scenes.
+
+We operate some of Chime's most consequential systems. Our teams build real-time money movement and decisioning infrastructure at scale, including underwriting and eligibility, ledgering and reconciliation, capital markets workflows, repayment systems, and financial transactions that must be correct, resilient, and auditable.
+
+As a Senior Software Engineer in Lending, you'll work at the seam between member-facing products and the platforms that make them possible. This is a role for engineers who want to own more than a single service or feature area. You'll lead technical initiatives that cut across products, platforms, and partner teams, helping shape how Lending evolves as a system, not just how one team ships.
+
+You'll design and build backend systems where correctness, reliability, speed, and operational rigor matter deeply. You'll partner closely with Product, Design, Risk, Data Science, Analytics, Finance, and Operations to turn ambiguous opportunities into durable solutions, influence technical direction across team boundaries, and help raise the bar for how Lending engineers build together.
+
+**Why join Lending?**
+---------------------
+
+**Work on systems that matter**
+
+The products and platforms we build directly impact millions of members and sit at the center of Chime's mission to help everyday people unlock financial progress. The problems are complex, the stakes are real, and the work matters.
+
+**Own a bigger surface area**
+
+This role is designed for engineers who want broader scope. You won't be limited to a narrow feature lane. You'll work across product experiences and shared infrastructure, helping connect strategy, systems, and execution across Lending.
+
+**Build where product and platform meet**
+
+Some of the most interesting engineering work happens in the seams: where member experience depends on credit strategy, where product velocity depends on platform leverage, and where financial correctness meets business speed. This role sits in the middle of those seams and gives you meaningful influence over how they scale.
+
+**Operate in a fast-moving, high-accountability environment**
+
+Lending is a fast-paced fintech environment where we care about moving quickly and building well. We value thoughtful design, strong engineering judgment, high-quality code, and operational excellence. We also actively use AI where it can improve quality, speed, and leverage.
+
+**Grow your technical leadership**
+
+At L5, you'll be expected to do more than deliver strong execution. You'll lead through ambiguity, drive alignment across teams, shape architecture and engineering patterns, and improve how the org operates over time. This is a strong role for engineers who want to expand their influence and prepare for even larger technical scope.
+
+**In this role, you can expect to**
+-----------------------------------
+
+* Lead end-to-end architecture and delivery of backend systems that connect member-facing lending products with shared platforms such as Credit Risk, Capital Markets, Repayments, servicing, and core financial systems
+* Drive complex, cross-team initiatives from problem definition through architecture, implementation, rollout, and iteration, especially where multiple teams or domains need to move in sync
+* Own technical problems with real business and member impact, and bring structure, momentum, and clarity when the path is not obvious
+* Define and evolve APIs, integration patterns, and data contracts so product teams can move faster without compromising safety, correctness, or reuse
+* Design for scale, resiliency, observability, and operational excellence, with strong handling of failures, retries, reconciliation, auditability, and edge cases
+* Identify opportunities to turn one-off product needs into reusable platform capabilities that unlock future velocity across Lending
+* Partner closely with Product, Design, Risk, Data Science, Analytics, Finance, and Operations to translate ambiguous problems into practical, high-leverage technical solutions
+* Influence how product and platform teams work together by clarifying ownership, reducing integration friction, and improving the quality of technical decision-making across boundaries
+* Participate in on-call and incident response, and lead efforts to turn production lessons into lasting improvements in systems, tooling, and engineering practices
+* Mentor other engineers through design reviews, technical feedback, and hands-on partnership, helping raise the leadership capacity of the broader org
+* Contribute to roadmap and strategy conversations by identifying where platform investments can unlock multiple product outcomes over time
+
+**To thrive in this role, you have**
+------------------------------------
+
+* 8+ years of experience building and operating production software at scale, with a strong track record of owning backend systems end-to-end
+* Strong backend engineering fundamentals, ideally with Ruby on Rails or a comparable framework, and experience building APIs and distributed systems in production
+* Experience with transactional databases, asynchronous processing, caching, and large-scale application architecture
+* Strong system design judgment and the ability to make sound tradeoffs across correctness, scalability, resiliency, speed, and long-term maintainability
+* A track record of leading complex projects that span multiple teams, systems, or business workflows
+* Experience working in fintech, lending, banking, payments, risk, or other high-integrity domains where correctness, traceability, and operational rigor matter deeply
+* A high-ownership mindset and comfort operating in ambiguity, including the ability to create clarity, drive alignment, and move important work forward without waiting for perfect structure
+* Strong communication and collaboration skills, with the ability to influence across engineering and cross-functional teams in a low-ego, effective way
+* A product mindset and strong instincts for connecting technical decisions to member experience and business outcomes
+* Experience mentoring engineers and helping teams raise the bar on design quality, testing, operational excellence, and engineering ownership
+* Curiosity, sound judgment, and a genuine desire to understand systems deeply and improve them over time
+
+**Nice-to-have**
+----------------
+
+* Experience with lending or credit systems such as underwriting, eligibility, line assignment, limits, repayments, collections, servicing, or decisioning
+* Experience with financial platform domains such as capital markets workflows, reconciliations, ledgering, accounting interfaces, partner integrations, or bank integrations
+* Familiarity with experimentation, analytics, and data-informed systems used to safely evolve decisioning and product strategy over time
+* Experience helping product teams adopt shared platform capabilities through strong APIs, abstractions, internal tooling, or platform patterns
+
+#LI-AC2 #LI-Hybrid
+
+**A little about us**
+---------------------
+
+At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank\*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.
+
+We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.
+
+We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.
+
+We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.
+
+Because if we don't—who will?
+
+* Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.
+
+**What we offer for our full-time, regular employees**
+------------------------------------------------------
+
+* Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.
+* Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.
+* ✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.
+* Generous vacation policy and company-wide paid days off
+* 1% of your time off to support local community organizations of your choice
+* Annual wellness stipend to use towards eligible wellness related expenses
+* Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents
+* Access to family planning reimbursement
+* A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress
+
+  
+
+We know that great work can't be done without a diverse team and inclusive environment. That's why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.
+
+Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact: [email]
+
+To learn more about how Chime collects and uses your personal information during the application process, please see the Chime Applicant Privacy Notice.",Banking & Lending,https://www.glassdoor.com/Overview/W-EI_IE1493686.htm,https://media.glassdoor.com/sql/1493686/chime-squarelogo-1603130969275.png,https://www.chime.com,"San Francisco, CA",1001 to 5000 Employees,Unknown / Non-Applicable,"Chime was created because we believe everyone can unlock financial progress, and we want to develop solutions and services to empower people to succeed. The premise upon which we started Chime is simple: basic banking services should be helpful, transparent, and easy. Our easy-to-use tools and intuitive platforms give members the ability to have more control over their money and to take action toward achieving their financial ambitions.
+
+By designing a member-centric banking app with easy-to-understand financial tools, we’re creating a more competitive market with options for everyday Americans. We offer access to accounts with no overdraft fees, provide members the chance to receive their pay up to 2 days early* with direct deposit, help them build credit history, and build financial literacy to hit their goals—among many other things.
+
+Since 2012, we’ve grown our team to more than 1500 Chimers across 3 offices. But more than that, we’ve expanded the products and services we offer to our members based on member feedback. And in doing so, we’ve disrupted the banking industry and changed the conversation for everyday people about money on a national level.
+
+Chime is a financial technology company, not a bank. Banking services are provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.
+
+*Early access to direct deposit funds depends on the timing of the submission of the payment file from the payer. We generally make these funds available on the day the payment file is received, which may be up to 2 days earlier than the scheduled payment date.",,,3.4,,,
+gd-1010339849072,glassdoor,https://www.glassdoor.com/job-listing/j?jl=1010339849072,,Senior Java Software Engineer,Luxoft,"Weehawken, NJ, USA",2026-12-01,,direct_data,yearly,98718.0,147258.0,USD,False,,,organic,,"##### **Project description**
+
+Quote, order, and trade events that we exchange with distributors and trading venues all pass through our stateless, event-driven Java microservices for pricing and execution.
+
+##### **Responsibilities**
+
+As part of the Structured Products team, you’ll build and operate these services, keeping them fast, correct, observable, secure, and boringly reliable.
+
+##### **Skills**
+
+Must have
+
+We're looking for someone who:
+
+has built and run production backend services in modern Java and Spring Boot
+
+knows Kafka well past the basics: error handling, bad messages that keep failing, and changing Avro schemas safely with Schema Registry
+
+has shipped services through CI/CD onto Kubernetes
+
+measures success by business problems solved, not tickets closed
+
+takes ownership of what they deliver, and proves it with tests and guardrails that catch problems before clients do
+
+has real experience with AI coding tools, and is eager to experiment with and evolve how we build software
+
+communicates clearly, gives honest feedback, and welcomes it in return
+
+Nice to have
+
+Financial industry experience, especially with structured products, RFQ and quote workflows, order routing, or trade lifecycle events is a plus.
+
+##### **Other**
+
+Languages
+
+English: C1 Advanced
+
+Seniority
+
+Senior
+
+  
+
+Weehawken, United States of America
+
+Req. VR-126294
+
+Java
+
+BCM Industry
+
+30/11/2026
+
+Req. VR-126294",Information Technology Support Services,https://www.glassdoor.com/Overview/W-EI_IE116344.htm,https://media.glassdoor.com/sql/116344/luxoft-squareLogo-1680621207572.png,https://www.luxoft.com/,"Zug, Switzerland",10000+ Employees,Unknown / Non-Applicable,"Luxoft, a DXC Technology Company, is a digital strategy and software engineering firm providing bespoke technology solutions that drive business change for customers globally. As part of DXC Technology (NYSE: DXC), Luxoft enables business transformation, enhances customer experiences, and boosts operational efficiency through its strategy, consulting, and engineering services.
+
+Luxoft combines a unique blend of engineering excellence and deep industry expertise to serve clients globally, specializing in automotive, financial services, travel and hospitality, healthcare, life sciences, media and telecommunications.
+
+Luxoft is well known for its consistent high level of delivery and complex project management, its premier digital engineering talent, exceptional client focus, and agility, creativity, and remarkable problem-solving capabilities.",,,3.7,,,
+gd-1010339617281,glassdoor,https://www.glassdoor.com/job-listing/j?jl=1010339617281,,Software Engineer - Pre-Trade Analytics,Clear Street,"New York, NY, USA",2026-12-01,,direct_data,yearly,170000.0,220000.0,USD,False,,,organic,,"**About Clear Street:**
+
+  
+
+Clear Street's mission is to give every sophisticated investor access to every asset, in every market, through a unified platform built for speed, transparency and scale.
+
+We give our clients the technology, tools, and service once reserved for the largest institutions, rebuilt with modern infrastructure. Our single, cloud-native, end-to-end capital markets platform powers investor growth today and is transforming how they can interact with markets tomorrow.
+
+For more information, visit https://clearstreet.io.
+
+  
+
+**The Role**:
+
+As a Senior Software Engineer, you will play a foundational role in building our platform for creating, publishing, and maintaining custom baskets. You'll also help build a strategy builder that uses AI to generate algorithmic baskets, and integrate with our trading systems to execute trades.
+
+You'll join a team of passionate, collaborative engineers tackling non-trivial problems that demand careful trade-off analysis, clean system design, and efficient implementation. You will work across the full stack, from data ingestion and processing pipelines to AI-driven analytics and client-facing API layers, on a high-SLA financial platform built to the highest engineering standards. You will help evolve our technical standards and best practices, and promote a culture of excellence.
+
+  
+
+**The Team:**
+
+Our team is composed of highly talented, motivated engineers passionate about pushing the boundaries of financial technology. Together, we are building a platform at the forefront of technological innovation that will serve institutional clients globally. As a member of our team, you will work with cutting-edge technologies, collaborate with colleagues from diverse backgrounds, and make a meaningful impact on the financial industry. We value creativity, innovation, and a strong work ethic, and are committed to giving every team member the support and resources they need to succeed.
+
+  
+
+**Requirements:**
+
+* You have 5+ years of professional experience building highly scalable backend services in Java or Python.
+  + **Python:** deep fluency in FastAPI, Pydantic, and async patterns.
+  + **Java:** high-concurrency, high-performance, real-time systems; Spring Boot; and strong API design.
+* You've also worked with relational databases such as PostgreSQL and with data processing libraries. Proficiency in one language is required; experience in both is a strong plus.
+* You are fluent in AI-assisted development workflows, leveraging tools such as Claude Code to accelerate delivery, and are comfortable with Spec-Driven Development (SDD).
+* You take end-to-end ownership of problems. Given a complex or ambiguous requirement, you can independently define the approach, navigate trade-offs, and drive a solution from initial design and coding through production delivery without hand-holding at each step.
+* You can clearly articulate the nuances of system design and architectural paradigms to both engineers and non-technical stakeholders.
+* You prioritize end-user experience, and it shows in your API design, functionality, and performance.
+* You have a strong command of design patterns, data structures, and algorithms.
+* You will help mentor team members, define engineering standards, and drive a system design approach to building new services.
+* You are comfortable working in, or learning, domains such as financial risk or pre-trade analytics. A strong plus: exposure to finance with an understanding of instruments and concepts such as swaps, custom baskets, the trade lifecycle, performance calculations and attribution, and factor models.
+
+  
+
+**We offer:**
+
+* The opportunity to join a growing team where you can make a real difference.
+* A modern, high-quality codebase with minimal technical debt and significant room to build new services and features.
+* A team that embraces AI assistance and pairs it with a strong focus on DevOps, observability, and CI/CD best practices.
+* A meritocratic culture that champions collaboration and rewards impact.
+* Competitive compensation, benefits, and perks.
+
+  
+
+The Base Salary Range is $170,000 - $220,000. These ranges are representative of the starting base salaries for this role at Clear Street. Which range a candidate fits into and where a candidate falls in the range will be based on job related factors such as relevant experience, skills, and location. These ranges represent Base Salary only, which is just one element of Clear Street's total compensation. The ranges stated do not include other factors of total compensation such as bonuses or equity.
+
+At Clear Street, we offer competitive compensation packages, company equity, 401k matching, gender neutral parental leave, and full medical, dental and vision insurance. Our belief has always been that we are better as a business when we are all together in person. We are requiring employees to be in the office 4 days per week. In-office benefits include lunch stipends, fully stocked kitchens, happy hours, a great location, and amazing views.
+
+Our top priority is our people. We're continuously investing in a culture that promotes collaboration. We help each other through challenges and celebrate each other's successes. We believe that modern workplaces succeed by virtue of having high-performance workforces that are diverse — in ideas, in cultures, and in experiences. We put in the effort to make such a workplace a daily reality and are proud to be an equal opportunity employer. #LI-Hybrid",,https://www.glassdoor.com/Overview/W-EI_IE3174404.htm,https://media.glassdoor.com/sql/3174404/clear-street-squareLogo-1658756665280.png,https://clearstreet.io/,"New York, NY",501 to 1000 Employees,Unknown / Non-Applicable,"Speed, Transparency and Scale for Sophisticated Investors.™
+
+Clear Street’s mission is to give every sophisticated investor access to every asset, in every market, through a unified platform built for speed, transparency and scale.
+
+We give our clients the technology, tools, and service once reserved for the largest institutions, rebuilt with modern infrastructure. Our single, cloud-native, end-to-end capital markets platform powers investor growth today and is transforming how they can interact with markets tomorrow.
+
+For more information, visit https://clearstreet.io.
+
+
+CSG operates through several regulated entities located in jurisdictions that have specific disclosure requirements. Access the disclosures: https://www.clearstreet.io/legal/regulatory-disclosures
+
+Copyright © 2025 Clear Street LLC. All rights reserved.",,,3.3,,,

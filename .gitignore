@@ -1,0 +1,33 @@
+# Secretos y datos personales (nunca al repo)
+.env
+perfil.yaml
+perfiles/
+cv.*
+*.pdf
+*.docx
+*.doc
+perfil*.yaml
+!perfil.ejemplo.yaml
+.env.*
+mi_carta*.md
+cv_para_gemini.md
+results/
+datos/
+*.db
+*.bak_*
+
+# Entorno y caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Restos que Iván borrará a mano
+basura/
+.tmp/
+
+# Notas internas de desarrollo (solo en local; no se publican)
+CLAUDE.md
+docs/
+.superpowers/

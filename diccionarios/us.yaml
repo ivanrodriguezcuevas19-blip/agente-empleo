@@ -1,0 +1,26 @@
+nombre_pais: United States
+country_indeed: usa
+moneda: USD
+# Orientativo y sin verificar: mensual bruto (prácticas / empleo).
+sugerencia_salario: {practicas: 3500, empleo: 6000}
+# Término que se antepone a cada puesto cuando combinar_practicas es true (p. ej. "intern data analyst").
+termino_principal: intern
+practicas: [intern, interns, internship, internships, co-op, co-ops, "new grad*", entry level]
+excepcion_senior: 'intern|co-op|new grad|trainee|student|apprentice'
+seniority: [senior, sr, lead, manager, head, director, principal, staff, vp, chief]
+regular_job:
+  - '\b([2-9]|1[0-9])\s*\+?\s*(anos|years|yrs)\b'
+  - 'permanent (contract|position|role)'
+pais: [usa, united states, us]
+no_pais: [canada, uk, united kingdom, mexico, india, spain]
+ciudades:
+  New York, NY:
+    alias: [new york, nyc, brooklyn, manhattan, queens, bronx, staten island, jersey city, hoboken,
+      long island city]
+    metro: [", ny, usa", ", nj, usa", ", ct, usa", new york, new jersey, connecticut]
+    jobspy:
+      indeed: New York, NY
+      linkedin: New York, NY
+      glassdoor: New York, NY
+# Formato de {{FECHA}} en las cartas (strftime).
+formato_fecha: '%m/%d/%Y'

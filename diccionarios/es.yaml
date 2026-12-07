@@ -1,0 +1,41 @@
+# Diccionario de España. Los términos se comparan sin tildes ni mayúsculas.
+# Palabras sueltas: límite de palabra (+ plural opcional). Frases (con espacio): solo límite por la izquierda.
+nombre_pais: Spain
+country_indeed: spain
+moneda: EUR
+# Orientativo y sin verificar: mensual bruto (prácticas / empleo).
+sugerencia_salario: {practicas: 800, empleo: 2000}
+# Término que se antepone a cada puesto cuando combinar_practicas es true (p. ej. "prácticas data analyst").
+termino_principal: prácticas
+# Reproduce _INTERN_HINT de agent.py: `*` = sin límite de palabra por ese lado; los plurales van como términos.
+practicas: [intern, interns, internship, internships, "*practicas*", "*becario*", "*becaria*",
+  beca, becas, "*trainee*", estudiante, estudiantes, student, students, "*convenio*",
+  "*fin de grado*", "*fin de master*", tfm, tfg, "*graduate program*", "*working student*", "*werkstudent*",
+  "*apprentice*"]
+# Subcadenas (sin límite de palabra, como agent.py:417): un título que las contiene nunca es "senior".
+excepcion_senior: 'intern|pr[aá]cticas|becari|\bbeca|trainee|estudiante|student'
+seniority: [senior, sr, lead, manager, head, director, principal, staff, jefe, responsable]
+# Patrones regex (sobre texto sin tildes) de "puesto normal": años de experiencia o contrato fijo.
+regular_job:
+  - '\b([2-9]|1[0-9])\s*\+?\s*(anos|years|yrs)\b'
+  - 'contrato indefinido'
+  - 'indefinite contract'
+  - 'permanent (contract|position|role)'
+  - 'contrato fijo'
+pais: [spain, espana, madrid, barcelona, valencia, sevilla, bilbao, malaga, zaragoza]
+no_pais: [portugal, united kingdom, london, paris, berlin, lisbon, france, germany]
+ciudades:
+  Madrid:
+    alias: [madrid]
+    metro: [comunidad de madrid, community of madrid, alcala de henares, alcobendas, getafe, leganes,
+      pozuelo, las rozas, mostoles, majadahonda, fuenlabrada, tres cantos, rivas, boadilla]
+    # Lo que indica claramente otra ciudad ("no es Madrid"), de _OTHER_CITY de agent.py
+    excluir: [barcelona, catalu, valencia, sevilla, bilbao, malaga, zaragoza, vizcaya, bizkaia, alicante,
+      murcia, valladolid, coruna, vigo, granada, palma, san sebasti, donostia, lisbo, london, paris,
+      berlin, portugal]
+    jobspy:
+      indeed: Madrid
+      glassdoor: Madrid
+      linkedin: Madrid, Community of Madrid, Spain
+# Formato de {{FECHA}} en las cartas (strftime).
+formato_fecha: '%d/%m/%Y'

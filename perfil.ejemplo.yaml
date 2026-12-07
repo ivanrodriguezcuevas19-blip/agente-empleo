@@ -1,0 +1,29 @@
+# Perfil de ejemplo: Ana, desarrolladora backend en Ciudad de México (empleo).
+nombre: "Ana"
+idioma_cartas: oferta
+cv: cv.md
+busquedas:
+  - id: mx-backend
+    tipo: empleo
+    pais: mx
+    ciudades: ["Ciudad de México", "Remoto"]
+    puestos: ["backend developer", "desarrollador python"]
+    palabras_practicas: auto
+    excluir: ["senior", "lead", "sr."]
+    salario_minimo: null
+    salario_objetivo: null
+    horas_max_semana: null
+    antiguedad_dias: auto
+fuentes: auto   # o p. ej. {glassdoor: true, stc: true}; STC = prácticas de datos/IA en Madrid, solo si lo pides
+linkedin: {max_busquedas: 4, pausa_s: 60, espera_bloqueo_s: 240}
+# Webs de empleo de empresas (opcional). Formato: id, company, kind (greenhouse, lever, recruitee, personio,
+# teamtailor, workday, smartrecruiters o amazon) y el identificador que pida cada tipo. Ejemplo:
+#   - {id: ejemplo, company: Ejemplo, kind: greenhouse, tokens: [ejemplo]}
+# De sus webs solo pasan los títulos que contienen alguno de tus `puestos` tal cual ("data science" no
+# incluye "Data Scientist"): añade las variantes a `puestos` o usa `filtros_web`.
+empresas: []
+cartas: {activar: true, prioridad_minima: 60, max_por_ejecucion: 2, plantilla: auto}
+prioridad: {}
+categorias: {}
+zonas: {}
+filtros: {}

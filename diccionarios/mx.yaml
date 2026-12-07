@@ -1,0 +1,48 @@
+nombre_pais: Mexico
+country_indeed: mexico
+moneda: MXN
+# Orientativo y sin verificar: mensual bruto (prácticas / empleo).
+sugerencia_salario: {practicas: 8000, empleo: 25000}
+# Término que se antepone a cada puesto cuando combinar_practicas es true (p. ej. "becario data analyst").
+termino_principal: becario
+practicas: [becario, becarios, becaria, becarias, practicante, practicantes, trainee, trainees, intern, interns, servicio social, practicas profesionales, residencia profesional, residencias profesionales]
+excepcion_senior: 'intern|pr[aá]cticas|becari|\bbeca|trainee|estudiante|student|practicante|servicio social|residencia profesional'
+seniority: [senior, sr, lead, manager, head, director, principal, staff, jefe, responsable, gerente, coordinador]
+regular_job:
+  - '\b([2-9]|1[0-9])\s*\+?\s*(anos|years|yrs)\b'
+  - 'contrato por tiempo indeterminado'
+  - 'contrato indefinido'
+  - 'permanent (contract|position|role)'
+pais: [mexico, mx, mex, cdmx, df, distrito federal, jalisco, jal, nuevo leon, n.l., nl, queretaro, puebla,
+  guanajuato, edomex, estado de mexico, yucatan, baja california, chihuahua, coahuila, sonora, veracruz,
+  sinaloa, aguascalientes, san luis potosi]
+no_pais: [usa, united states, new mexico, spain, espana, canada, uk]
+ciudades:
+  Ciudad de México:
+    alias: [ciudad de mexico, mexico city, cdmx, dif, df, distrito federal, miguel hidalgo, cuauhtemoc,
+      benito juarez, alvaro obregon, coyoacan, tlalpan, azcapotzalco, iztapalapa, iztacalco, cuajimalpa,
+      santa fe, polanco, gustavo a madero, gustavo a. madero, venustiano carranza, xochimilco,
+      magdalena contreras, tlahuac, milpa alta, naucalpan, tlalnepantla, huixquilucan]
+    metro: [dif, df, cdmx, ciudad de mexico, distrito federal, "mex, mexico", estado de mexico, edomex,
+      naucalpan, tlalnepantla, huixquilucan, ecatepec]
+    jobspy:
+      indeed: Ciudad de México
+      linkedin: Mexico City, Mexico
+      glassdoor: Ciudad de México
+  Monterrey:
+    alias: [monterrey, san pedro garza, san nicolas de los garza, apodaca, santa catarina, escobedo,
+      "guadalupe, nl", "guadalupe, nle"]
+    metro: [nle, nl, nuevo leon, n.l.]
+    jobspy:
+      indeed: Monterrey, Nuevo León
+      linkedin: Monterrey, Nuevo León, Mexico
+      glassdoor: Monterrey
+  Guadalajara:
+    alias: [guadalajara, zapopan, tlaquepaque, tonala, tlajomulco]
+    metro: [jal, jalisco]
+    jobspy:
+      indeed: Guadalajara, Jalisco
+      linkedin: Guadalajara, Jalisco, Mexico
+      glassdoor: Guadalajara
+# Formato de {{FECHA}} en las cartas (strftime).
+formato_fecha: '%d/%m/%Y'
